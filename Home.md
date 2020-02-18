@@ -19,8 +19,8 @@ We're students from UPC coursing VG Dev by the name of
 ![The Squad]()
 
 ## Index
-· [General Analysis]()
-· [Design]()
-· [UI]()
-· [Audio]()
-· [Art]()
+- [General Analysis]()
+- [Design]()
+- [UI]()
+- [Audio]()
+- [Art]()
