@@ -17,3 +17,10 @@ We're students from UPC coursing VG Dev by the name of
 |**Arnau Lucena** |Coding|![The Weeb]()|
 
 ![The Squad]()
+
+## Index
+· [General Analysis]()
+· [Design]()
+· [UI]()
+· [Audio]()
+· [Art]()
