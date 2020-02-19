@@ -1,6 +1,6 @@
-# Smash TV
+# Pang
 
-Smash TV was created in 1990 by Eugene Jarvis and Mark Turmell. It's an arcade game with futuristic and violent themes consisting in a game show in which players must clear rooms by killing waves of enemies and collecting guns, power-ups and prizes.
+Pang (also known as Buster Bros.) is a videogame created in 1989 by Mitchell Corporation that consists in two players cooperating in destroying various bubbles bouncing around the screen.
 
 ![Screenshot](https://github.com/WillyTrek19/Smash-TV/blob/master/Wiki/Screenshot.png)
 ## Who are we?
