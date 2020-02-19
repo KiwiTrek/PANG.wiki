@@ -13,7 +13,7 @@ We're students from UPC coursing VG Dev by the name of
 |:---------------:|:----:|:-------------:|
 |**Guillem Álava**|Coding|![The Furry]()|
 |**Sergi Colomer**|Coding|![The God]()|
-|**Abraham Díaz** |Coding|![The Reference]()  |
+|**Abraham Díaz** |Coding|![The Walking Reference]()  |
 |**Arnau Lucena** |Coding|![The Weeb]()|
 
 ![The Squad]()
