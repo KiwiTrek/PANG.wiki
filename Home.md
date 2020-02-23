@@ -11,7 +11,7 @@ We're students from UPC coursing VG Dev by the name of
 
 |       Name      | Role |   Photo  |
 |:---------------:|:----:|:-------------:|
-|**Guillem Álava**|Coding|![The Furry]()|
+|**Guillem Álava**|Coding|![The Furry](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Photos/The%20Furry.png)|
 |**Sergi Colomer**|Coding|![The God]()|
 |**Abraham Díaz** |Coding|![The Walking Reference]()  |
 |**Arnau Lucena** |Coding|![The Weeb]()|
