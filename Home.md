@@ -12,9 +12,9 @@ We're students from UPC coursing VG Dev by the name of
 |       Name      | Role |   Photo  |
 |:---------------:|:----:|:-------------:|
 |**Guillem Álava**|Coding|![The Furry](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Photos/The%20Furry.png)|
-|**Sergi Colomer**|Coding|![The God]()|
-|**Abraham Díaz** |Coding|![The Walking Reference]()  |
-|**Arnau Lucena** |Coding|![The Weeb]()|
+|**Sergi Colomer**|Coding|![The God](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Photos/The%20God.png)|
+|**Abraham Díaz** |Coding|![The Walking Reference](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Photos/The%20Reference.png)  |
+|**Arnau Lucena** |Coding|![The Weeb](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Photos/The%20Weeb.png)|
 
 ![The Squad]()
 
