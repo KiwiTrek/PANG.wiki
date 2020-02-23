@@ -8,15 +8,14 @@ In this project, we extracted its assets to recreate this game using the SDL lib
 ## Who are we?
 ![Logo](https://github.com/WillyTrek19/PANG/blob/master/Wiki/LogoSmol.png)
 
-We're students from UPC coursing VG Dev by the name of
-### Bruhmentium INC.
+# Bruhmentium INC.
 
 |       Name      | Role |   Photo  |
 |:---------------:|:----:|:-------------:|
-|**Guillem Álava**|Coding|![The Furry](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Photos/The%20Furry.png)|
-|**Sergi Colomer**|Coding|![The God](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Photos/The%20God.png)|
-|**Abraham Díaz** |Coding|![The Walking Reference](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Photos/The%20Reference.png)  |
-|**Arnau Lucena** |Coding|![The Weeb](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Photos/The%20Weeb.png)|
+|**Guillem Álava**([WillyTrek19 (Kiwi)](https://github.com/WillyTrek19))|Coding|![The Furry](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Photos/The%20Furry.png)|
+|**Sergi Colomer**([Lladruc37 (Lladruc)](https://github.com/Lladruc37))|Coding|![The God](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Photos/The%20God.png)|
+|**Abraham Díaz**([Theran1 (Theran)](https://github.com/Theran1))|Coding|![The Walking Reference](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Photos/The%20Reference.png)  |
+|**Arnau Lucena**([Weedzard (TitoLuce)](https://github.com/TitoLuce))|Coding|![The Weeb](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Photos/The%20Weeb.png)|
 
 ![The Squad]()
 
