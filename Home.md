@@ -26,6 +26,6 @@ You can check the other pages of the Wiki by clicking on the names below.
 - [General Analysis]()
 - [Design]()
 - [UI]()
-- [Audio]()
+- [Audio (OST & SFX)]()
 - [Art]()
 - [References]()
