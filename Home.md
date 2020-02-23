@@ -5,10 +5,10 @@ Pang (also known as Buster Bros.) is a videogame created in 1989 by Mitchell Cor
 In this project, we extracted its assets to recreate this game using the SDL library
 
 ![Screenshot](https://github.com/WillyTrek19/Smash-TV/blob/master/Wiki/Screenshot.png)
-## Who are we?
+# Who are we?
 ![Logo](https://github.com/WillyTrek19/PANG/blob/master/Wiki/LogoSmol.png)
 
-# Bruhmentium INC.
+## Bruhmentium INC.
 ***
 |       Name      | Role |   Photo  |
 |:---------------:|:----:|:-------------:|
