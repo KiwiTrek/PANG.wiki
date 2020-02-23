@@ -4,7 +4,7 @@ Pang (also known as Buster Bros.) is a videogame created in 1989 by Mitchell Cor
 
 ![Screenshot](https://github.com/WillyTrek19/Smash-TV/blob/master/Wiki/Screenshot.png)
 ## Who are we?
-![Logo]()
+![Logo](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Logo.png)
 
 We're students from UPC coursing VG Dev by the name of
 ### Bruhmentium INC.
