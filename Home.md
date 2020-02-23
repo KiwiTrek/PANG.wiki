@@ -20,6 +20,9 @@ In this project, we extracted its assets to recreate this game using the SDL lib
 ![The Squad]()
 
 ## Index
+
+You can check the other pages of the Wiki by clicking on the names below.
+
 - [General Analysis]()
 - [Design]()
 - [UI]()
