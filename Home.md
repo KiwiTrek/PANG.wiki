@@ -26,6 +26,6 @@ You can check the other pages of the Wiki by clicking on the names below.
 - [General Analysis]()
 - [Design]()
 - [UI]()
-- [Audio (OST & SFX)]()
+- [Audio (OST & SFX)](https://github.com/WillyTrek19/PANG/wiki/Audio-(OST-&-SFX))
 - [Art]()
 - [References]()
