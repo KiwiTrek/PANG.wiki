@@ -1,1 +1,1 @@
-Hi
+![Animals](file:///C:/Users/arnaulc/Documents/GitHub/PANG/Wiki/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Animals.png)
