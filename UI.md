@@ -1,1 +1,1 @@
-![Animals](file:///C:/Users/arnaulc/Documents/GitHub/PANG/Wiki/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Animals.png)
+![Animals](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites,%20original/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Animals.png?raw=true)
