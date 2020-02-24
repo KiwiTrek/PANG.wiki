@@ -1,3 +1,6 @@
+We have collected all of the game's sprites and edited them with transparent background to make their usage easier.
+(All credit goes to the members of "The Spriter's Resource" community, that took the time to extract them and made them available to the public, which can be found [here](https://www.spriters-resource.com/arcade/pangbusterbrospompingworld/))
+
 -Animals:
 
 ![Animals](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Animals.png?raw=true)
