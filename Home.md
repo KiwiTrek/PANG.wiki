@@ -30,4 +30,4 @@ You can check the other pages of the Wiki by clicking on the names below.
 - [Audio (OST & SFX)](https://github.com/WillyTrek19/PANG/wiki/Audio-(OST-&-SFX))
 - [References](https://github.com/WillyTrek19/PANG/wiki/References)
 
-> [Go back to the top]()
+> [Go back to the top](https://github.com/WillyTrek19/PANG/wiki#pang)
