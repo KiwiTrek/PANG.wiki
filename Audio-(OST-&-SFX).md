@@ -5,7 +5,7 @@ For the complete folder, click [here](https://github.com/WillyTrek19/PANG/tree/m
 
 |Track |   Level-Stage  |   Level Screenshot  |
 |:----:|:-------------:|:-------------:|
-|Mt. Fuji|1-1 / 1-2 / 1-3|![MtFuji](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Screenshots/Mt%20Fuji.png)|
+|[Mt. Fuji](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/OST/PANG%20(Arcade)%20-%20Soundtrack%201%20-%20Mt%20Fuji.ogg)|1-1 / 1-2 / 1-3|![MtFuji](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Screenshots/Mt%20Fuji.png)|
 |Mt. Keirin|2-4 / 2-5 / 2-6|![MtKeirin](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Screenshots/Mt%20Keirin.png)|
 |Emerald Temple & New York|3-7 / 3-8 / 3-9 **//** 14-40 / 14-41/ 14-42|![EmeraldSplash](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Screenshots/Emerald%20Temple.png) ![NY](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Screenshots/New%20York.png)|
 |Angkor Watt & Athens|4-10 / 4-11 / 4-12 **//** 11-31 / 11-32 / 11-33|![Angkor](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Screenshots/Ankor%20Watt.png) ![Athens](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Screenshots/Athens.png)|
