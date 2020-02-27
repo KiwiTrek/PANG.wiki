@@ -1,4 +1,4 @@
-#### Index of content
+### Index of content
 
 1. Welcome Page
 
