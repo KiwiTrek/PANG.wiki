@@ -23,9 +23,9 @@ In this project, we extracted its assets to recreate this game using the SDL lib
 
 You can check the other pages of the Wiki by clicking on the names below.
 
-- [General Analysis]()
-- [Design]()
-- [UI]()
+- [General Analysis](https://github.com/WillyTrek19/PANG/wiki/General-analysis)
+- [Design](https://github.com/WillyTrek19/PANG/wiki/Design)
+- [Art](https://github.com/WillyTrek19/PANG/wiki/Art)
+- [UI](https://github.com/WillyTrek19/PANG/wiki/UI)
 - [Audio (OST & SFX)](https://github.com/WillyTrek19/PANG/wiki/Audio-(OST-&-SFX))
-- [Art]()
-- [References]()
+- [References](https://github.com/WillyTrek19/PANG/wiki/References)
