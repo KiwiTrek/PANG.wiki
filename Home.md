@@ -16,7 +16,7 @@ In this project, we extracted its assets to recreate this game using the SDL lib
 |**Sergi Colomer** ([Lladruc37 (Lladruc)](https://github.com/Lladruc37))|Coding|![The God](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Header/Photos/The%20God.png)|
 |**Arnau Lucena** ([Weedzard (TitoLuce)](https://github.com/TitoLuce))|Coding|![The Weeb](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Header/Photos/The%20Weeb.png)|
 |**Abraham Díaz** ([Theran1 (Theran)](https://github.com/Theran1))|Coding|![The Walking Reference](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Header/Photos/The%20Reference.png)  |
-
+### The bois
 ![The Squad](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Header/Photos/The%20Smol%20Bois.jpg)
 
 ## Index
