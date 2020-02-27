@@ -28,26 +28,57 @@ For the complete folder, click [here](https://github.com/WillyTrek19/PANG/tree/m
 # The SFX
 ## 1. Initial
 
-   1.1. [Entered credit to play](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Credit%20(Coin%20entered).wav)
+1.1. [Entered credit to play](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Credit%20(Coin%20entered).wav)
 
-   1.2. [Select screen clock ticking down](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Clock%20Counter.wav)
+1.2. [Select screen clock ticking down](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Clock%20Counter.wav)
 
 ## 2. General sounds
 
-   2.1. [Balloon Popped](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Balloon%20Popped.wav)
+2.1. [Balloon Popped](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Balloon%20Popped.wav)
 
-   2.2. [Wire shot](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Shot%20Claw.wav)
+2.2. [Wire shot](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Shot%20Claw.wav)
 
-   2.3. [Collectible obtained](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Collectible%20obtained.wav)
+2.3. [Platform destroyed](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Platform%20Destroyed.wav)
 
-   2.4. [Got hit by a balloon](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Been%20Hit.wav)
+2.4. [Collectible obtained](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Collectible%20obtained.wav)
 
-   2.5. [High Score achieved & Extra Life](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/New%20Extend%20(Highscore%C2%BF)%20%26%20Extra%20Life.wav)
+2.5. [Got hit by a balloon](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Been%20Hit.wav)
+
+2.6. [Lost a life](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Missed%20(Ded).wav)
+
+2.7. [Wire gun gets stuck](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Unable%20to%20shoot.wav)
+
+2.8. [High Score achieved & Extra Life](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/New%20Extend%20(Highscore%C2%BF)%20%26%20Extra%20Life.wav)
 
 ## 3. World Map
 
-   3.1. [Plane flying towards next level](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Plane.wav)
+3.1. [Plane flying towards next level](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Plane.wav)
+
+## 4. Power Ups
+
+4.1. [Power Wire snatches on the ceiling](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Hookshot.wav)
+
+4.2. [Vulcan Missile shot](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Shotgun.wav)
+
+4.3. [Vulcan Missile shot hits the ceiling](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Shotgun%20Hits%20Ceiling.wav)
+
+## 5. Enemies
+
+5.1. [Enemy hit with a bubble](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Enemy%20Falling%2CHit%20with%20bubble%2C%20Bubble%20divides.wav)
+
+5.2. [Enemy hit with bubble (Bubble divides)](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Enemy%20Falling%2CHit%20with%20bubble%2C%20Bubble%20divides.wav)
+
+5.3. [Enemy dies](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Enemy%20Dead.wav)
+
+5.4. [Enemy Bird hits a balloon and makes it bounce](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Bird%20Bounces%20Bubble.wav)
 
 # Unused/Undefined
 |   Sound File  |   Description  |
 |:-------------:|:--------------:|
+|[Unused 1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/OST/PANG%20(Arcade)%20-%20Soundtrack%2018%20-%20Unused%201.ogg)|A cheerful and exciting short song either showing a special prize or related to some sort of luck-based roulette.|
+|[Unused 2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/OST/PANG%20(Arcade)%20-%20Soundtrack%2019%20-%20Unused%202.ogg)|A short tune that sounds like a victory screen or the unlocking of a level.|
+|[Undefined 1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Undefined/pang-012.wav)|A sound effect that looks like a metal barrel getting hit.|
+|[Undefined 2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Undefined/pang-014.wav)|Similar to the sound played when losing a life; but a bit slower and with more sounds added at the end.|
+|[Undefined 3](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Undefined/pang-016.wav)|Another victory sounding effect. Probably related to obtaining a collectible or an item; though never heard during the main game.
+|[Undefined 4](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Undefined/pang-017.wav)|A singular tick noise, very similar to the shot of the Vulcan Missile hitting the ceiling; but lower.|
+|[Undefined 5](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Undefined/pang-018.wav)|A long buzzing sound, probably signaling something not possible to be done.|
