@@ -29,3 +29,7 @@ For the complete folder, click [here](https://github.com/WillyTrek19/PANG/tree/m
 
 |   Trigger  | Sound | Screenshot |
 |:-----------:|:----:|:------------:|
+
+# Undefined sounds
+|   Sound File  |   Description  |
+|:-------------:|:--------------:|
