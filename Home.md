@@ -29,3 +29,5 @@ You can check the other pages of the Wiki by clicking on the names below.
 - [UI](https://github.com/WillyTrek19/PANG/wiki/UI)
 - [Audio (OST & SFX)](https://github.com/WillyTrek19/PANG/wiki/Audio-(OST-&-SFX))
 - [References](https://github.com/WillyTrek19/PANG/wiki/References)
+
+> [Go back to the top]()
