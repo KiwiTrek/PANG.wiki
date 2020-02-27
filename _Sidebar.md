@@ -11,3 +11,5 @@
 5. [UI](https://github.com/WillyTrek19/PANG/wiki/UI)
 
 6. [Audio](https://github.com/WillyTrek19/PANG/wiki/Audio-(OST-&-SFX))
+
+7. [References](https://github.com/WillyTrek19/PANG/wiki/References)
