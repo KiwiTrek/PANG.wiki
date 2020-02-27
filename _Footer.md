@@ -1,1 +1,1 @@
-[Go back to the top](https://github.com/WillyTrek19/PANG/wiki#pang)
+[Go back to the top](https://github.com/WillyTrek19/PANG/wiki#index-of-content)
