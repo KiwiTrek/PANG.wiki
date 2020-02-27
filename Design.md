@@ -19,7 +19,7 @@ As you can see, the games strong point isnt its lore, which probably was made up
 There are 50 stages divided between 17 locations (levels) around the map, every level having 3 stages, morning, afternoon and night, except for the last level wich only has 2 stages. 
 The objective of every stage is to clear the screen from all the balls, then after the 3rd stage is done, you have a short animation on a plane towards the next level.
 
-Most levels feature common enemies, the balls, different items and upgrades and animals.
+Most levels feature common enemies, the balls, different items and upgrades and animals apearences, which are scripted.
 
 Items drop ramdonly from enemies or Crystal Platforms.
 
