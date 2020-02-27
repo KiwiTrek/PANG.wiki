@@ -26,9 +26,27 @@ For the complete folder, click [here](https://github.com/WillyTrek19/PANG/tree/m
 
 
 # The SFX
+## 1. Initial
 
-|   Trigger  | Sound | Screenshot |
-|:-----------:|:----:|:------------:|
+   1.1. [Entered credit to play](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Credit%20(Coin%20entered).wav)
+
+   1.2. [Select screen clock ticking down](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Clock%20Counter.wav)
+
+## 2. General sounds
+
+   2.1. [Balloon Popped](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Balloon%20Popped.wav)
+
+   2.2. [Wire shot](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Shot%20Claw.wav)
+
+   2.3. [Collectible obtained](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Collectible%20obtained.wav)
+
+   2.4. [Got hit by a balloon](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Been%20Hit.wav)
+
+   2.5. [High Score achieved & Extra Life](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/New%20Extend%20(Highscore%C2%BF)%20%26%20Extra%20Life.wav)
+
+## 3. World Map
+
+   3.1. [Plane flying towards next level](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Plane.wav)
 
 # Unused/Undefined
 |   Sound File  |   Description  |
