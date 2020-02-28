@@ -8,7 +8,7 @@ As you can see, the games strong point isnt its lore, which probably was made up
 
 The controls of Pang are the following:
 + If the player presses the start button the game will start, initially asking for a coin and afterwards letting the player select a level
-+ If the player presses the one-player or two-player button will switch between playing one person or two people the game
++ If the player presses the one-player or two-player button will switch between one person or two people playing the game
 + If the player presses the shoot button the player will shoot upwards
 + There is also a 8-way joystick to move the player around the level
 
