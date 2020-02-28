@@ -16,11 +16,10 @@ They are identical for the second player if there is a second player playing the
 
 ![ControlLayout](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Controls/Pang_Controls.png?raw=true)
 
+
 # Gameplay: (for you Lladruc)
 
- sorry no era por hacerte el trabajo pero no se hablar de dificultad sin hacer gameplay y sin querer hice esto
-
-(On al levels, you can find a variety of common things: Balls of 3 different colours, they are the main enemy, the color itself not afecting the gameplay, its just a visual thing, they come in 4 different sizes, smallest to biggest, and shooting at a big one splits them into smaller ones, and if you shoot at one of the smaller ones, they die)
+On all levels you can find a variety things in common: Balls of 3 different colours, they are the main enemy of the game and the color itself doesn't affect the gameplay, its just a visual thing. The balls come in 4 different sizes and upon shooting at a big one it splits into two smaller ones. If you keep doing this two more times the ball will split into two balls of the smallest size which, upon shooting again will die.
 
 
 # Level Analisis:  difficulty, items / power-ups / enemies. Collision layout.
