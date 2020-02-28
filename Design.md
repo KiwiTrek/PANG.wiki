@@ -19,7 +19,11 @@ They are identical for the second player if there is a second player playing the
 
 # Gameplay: (for you Lladruc)
 
-On all levels you can find a variety things in common: Balls of 3 different colours, they are the main enemy of the game and the color itself doesn't affect the gameplay, its just a visual thing. The balls come in 4 different sizes and upon shooting at a big one it splits into two smaller ones. If you keep doing this two more times the ball will split into two balls of the smallest size which, upon shooting again will die.
+On all levels you can find a variety things in common:
+
+Balls of 3 different colours, they are the main enemy of the game and the color itself doesn't affect the gameplay, its just a visual thing. The balls come in 4 different sizes and upon shooting at a big one it splits into two smaller ones. If you keep doing this two more times the ball will split into two balls of the smallest size which, upon shooting again will die.
+
+![Balls](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Balloons.png?raw=true)
 
 
 # Level Analisis:  difficulty, items / power-ups / enemies. Collision layout.
