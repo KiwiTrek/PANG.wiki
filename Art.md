@@ -1,5 +1,5 @@
 We have collected all of the game's sprites and edited them with transparent background to make their usage easier.
-(Big thanks to the members of "The Spriter's Resource" community, that took the time to extract most of them and made them available to the public, which can be found [here](https://www.spriters-resource.com/arcade/pangbusterbrospompingworld/))
+(Big thanks to the members of "The Spriter's Resource" community, that took the time to extract a good amount of them and made them available to the public, which can be found [here](https://www.spriters-resource.com/arcade/pangbusterbrospompingworld/))
 
 -Animals:
 
