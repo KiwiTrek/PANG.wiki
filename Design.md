@@ -1,11 +1,12 @@
 # Narrative structure: 
 
-The game have little to no background story, Pang’s one consisting on two brothers traveling around the world fighting deathly balls that suddenly appear from the sky.
+The game has little to no background story, Pang’s one consisting on two brothers traveling around the world fighting deathly balls that suddenly appear from the sky.
 As you can see, the games strong point isnt its lore, which probably was made up on the spot; but at that time it was enough, due to its arcade nature, which by itself didnt usually focus on storytelling.
  
 
 # Controls: (for you Lladruc)
 
+![ControlLayout](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Controls/Pang_Controls.png?raw=true)
 
 # Gameplay: (for you Lladruc)
 
