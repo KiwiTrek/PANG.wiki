@@ -37,7 +37,7 @@ Items drop ramdonly from enemies or Crystal Platforms.
 
 This games dificulty is heavyly afected by RNG or Random  number generator, as a level can be rushed if you get a Vulcan Missile and a Force Field from the start and just spamm the trigger, and others
 
-1. Leven 1 Mount Fuji:
+1. Level 1 Mount Fuji:
    - Stage 1: The tutorial level, this level has the pecularity of not having any animals spawn, logical thing as this level only seems to want you to focus on what these balls are and how they behave, the Item drops are minimal but the full pool of items is available from the start
    - Stage 2:
    - Stage 3:
