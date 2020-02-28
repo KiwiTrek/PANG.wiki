@@ -6,8 +6,12 @@ As you can see, the games strong point isnt its lore, which probably was made up
 
 # Controls: (for you Lladruc)
 
-The controls of PANG are the following (The controls are identical for the second player if there is one):
-+ If the player presses the start button means he/she is ready to play and starts the game
+The controls of Pang are the following:
++ If the player presses the start button starts the game
++ If the player presses the exit button exits the current level he/she is in
++ If the player presses the shoot button the player will shoot upwards
++ There is also a 8-way joystick to move the player around the level
+(they are identical for the second player if there is one)
 
 ![ControlLayout](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Controls/Pang_Controls.png?raw=true)
 
