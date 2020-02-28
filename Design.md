@@ -7,8 +7,8 @@ As you can see, the games strong point isnt its lore, which probably was made up
 # Controls: (for you Lladruc)
 
 The controls of Pang are the following:
-+ If the player presses the shoot/start button the player will shoot upwards/start the game
-+ If the player presses the exit button exits the current level he/she is in
++ If the player presses the shoot button the player will shoot upwards
++ If the player presses the start button the game will start, initially asking for a coin and afterwards letting the player select a level
 + There is also a 8-way joystick to move the player around the level
 
 They are identical for the second player if there is a second player playing the game
