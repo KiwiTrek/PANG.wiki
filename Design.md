@@ -11,6 +11,7 @@ The controls of Pang are the following:
 + If the player presses the exit button exits the current level he/she is in
 + If the player presses the shoot button the player will shoot upwards
 + There is also a 8-way joystick to move the player around the level
+
 (they are identical for the second player if there is one)
 
 ![ControlLayout](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Controls/Pang_Controls.png?raw=true)
