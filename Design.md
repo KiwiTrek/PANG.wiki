@@ -6,6 +6,9 @@ As you can see, the games strong point isnt its lore, which probably was made up
 
 # Controls: (for you Lladruc)
 
+The controls of PANG are the following (The controls are identical for the second player if there is one):
++ If the player presses the start button means he/she is ready to play and starts the game
+
 ![ControlLayout](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Controls/Pang_Controls.png?raw=true)
 
 # Gameplay: (for you Lladruc)
