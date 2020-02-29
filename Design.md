@@ -32,7 +32,7 @@ On all levels you can find a variety things in common:
 
 + Blocks have a different layout each level. Some blocks disappear after being shot, others do not, and there is a third type that are hidden and can reveal bonuses.
 
-+ Enemies appear after a while of 
++ Enemies appear after a while (depending on the level it takes less time) start appearing
 
 If we understand an object as a thing we can touch and see, the only objects that exist in the game are,
 Power-ups, Enemies, balls, blocks
