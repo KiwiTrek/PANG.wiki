@@ -1,5 +1,5 @@
 # Page Content
-* [Narrative Structure]()
+* [Narrative Structure](https://github.com/WillyTrek19/PANG/wiki/Design#narrative-structure)
 * [Controls](https://github.com/WillyTrek19/PANG/wiki/Design#controls)
 * [Gameplay](https://github.com/WillyTrek19/PANG/wiki/Design#gameplay)
 * [Level Analysis:  difficulty, items / power-ups / enemies. Collision layout.](https://github.com/WillyTrek19/PANG/wiki/Design#level-analysis--difficulty-items--power-ups--enemies-collision-layout)
@@ -33,8 +33,7 @@ Balls of 3 different colors, they are the main enemy of the game and the color i
 
 ![Balls](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Balloons.png?raw=true)
 
-Describe the mechanics of how the player actually plays the game. What rules
-does the game implement? What objects need to be defined, what events need to be raised,
+What objects need to be defined, what events need to be raised,
 and what actions are fired for each event? It may be useful to break the objects down into
 subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects
 (walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller
