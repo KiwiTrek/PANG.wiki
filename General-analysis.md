@@ -1,8 +1,8 @@
 # Page Content
-· [Genre]()
-· [Games like Pang]()
-· [Technical Profile]()
-· [The history: From conception to legacy]()
+- [Genre]()
+- [Games like Pang]()
+- [Technical Profile]()
+- [The history: From conception to legacy]()
 # Genre
 # Games like Pang
 # Technical Profile
