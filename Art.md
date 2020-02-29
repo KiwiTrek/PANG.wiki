@@ -1,5 +1,5 @@
 # Page Content
-* [Mood Analysis & Concept Art](https://github.com/WillyTrek19/PANG/wiki/Art#mood-analysis-&-concept-art)
+* [Mood Analysis & Concept Art](https://github.com/WillyTrek19/PANG/wiki/Art#mood-analysis--concept-art)
 * [Spritesheets](https://github.com/WillyTrek19/PANG/wiki/Art#spritesheets)
 * [Analysis of each level](https://github.com/WillyTrek19/PANG/wiki/Art#level-analysis)
 * [Other Assets](https://github.com/WillyTrek19/PANG/wiki/Art#other-assets)
