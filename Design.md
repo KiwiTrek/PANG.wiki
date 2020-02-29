@@ -2,7 +2,7 @@
 * [Narrative Structure]()
 * [Controls](https://github.com/WillyTrek19/PANG/wiki/Design#controls)
 * [Gameplay](https://github.com/WillyTrek19/PANG/wiki/Design#gameplay)
-* [Level Analysis:  difficulty, items / power-ups / enemies. Collision layout.]()
+* [Level Analysis:  difficulty, items / power-ups / enemies. Collision layout.](https://github.com/WillyTrek19/PANG/wiki/Design#level-analysis--difficulty-items--power-ups--enemies-collision-layout)
 # Narrative structure
 
 The game has little to no background story, Pang’s one consisting on two brothers traveling around the world fighting deathly balls that suddenly appear from the sky.
