@@ -34,7 +34,7 @@ Balls of 3 different colors, they are the main enemy of the game and the color i
 
 ### Crystals & Stairs
 
-Blocks of crystal have a different layout each level. Some blocks disappear after being shot, others do not, and there is a third type that are hidden and can reveal bonuses.
+Blocks of crystal have a different layout each level. Some blocks disappear after being shot, others do not, and there is a third type that are hidden and can reveal bonuses. All of these blocks are always on the same spot of the level and are not random.
 
 Depending on the level there are also some stairs wich can help the player reach higher crystal platforms. A useful thing to know is that if the player is going up the stairs and is "inside" the crystal block, he/she can shoot through the block.
 
@@ -53,6 +53,7 @@ Power-ups can drop from a ball when it is killed. Each power-up does a different
 + Hourglass: Item that slows the balls down.
 + Clock: Item which stops the balls for a short time.
 + Dynamite: Item that pops all of the balloons down to their smallest size simultaneously.
++ 1-up: Item which gives the player one life permanently.
 
 Something to note is that there is no ammunition limit to any weapon.
 
@@ -60,9 +61,17 @@ Something to note is that there is no ammunition limit to any weapon.
 
 At a certain point in the stage, a food item will drop down that is worth several hundred (or thousand in the later stages) bonus points. These are different and of increasing value, until a 48,000-point cake slice is reached; thereafter the bonuses are all cake slices, alternating between 48,000 and 50,000 points.
 
+## Scoring
+
+At the end of a playthrough or if the player runs out of lives, he/she can insert more coins or end the "run" by introducing his/her name and assigning it to the score the player got throughout the whole run.
+
+The player gains score by aquiring power-ups, food and popping balls. As more balls are popped in quick succession more points are earned.
+
+Something to note is that the dynamite gives the maximum "combo points" for every ball popped.
+
 ------------------
 
-room objects (walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller
+scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller
 objects etc.
 
 
