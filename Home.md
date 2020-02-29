@@ -23,11 +23,11 @@ In this project, we extracted its assets to recreate this game using C++ and the
 
 You can check the other pages of the Wiki by clicking on the names below.
 
-- [General Analysis](https://github.com/WillyTrek19/PANG/wiki/General-analysis)
-- [Design](https://github.com/WillyTrek19/PANG/wiki/Design)
-- [Art](https://github.com/WillyTrek19/PANG/wiki/Art)
-- [UI](https://github.com/WillyTrek19/PANG/wiki/UI)
-- [Audio (OST & SFX)](https://github.com/WillyTrek19/PANG/wiki/Audio-(OST-&-SFX))
-- [References](https://github.com/WillyTrek19/PANG/wiki/References)
+1. [General Analysis](https://github.com/WillyTrek19/PANG/wiki/General-analysis)
+2. [Design](https://github.com/WillyTrek19/PANG/wiki/Design)
+3. [Art](https://github.com/WillyTrek19/PANG/wiki/Art)
+4. [UI](https://github.com/WillyTrek19/PANG/wiki/UI)
+5. [Audio (OST & SFX)](https://github.com/WillyTrek19/PANG/wiki/Audio-(OST-&-SFX))
+6. [References](https://github.com/WillyTrek19/PANG/wiki/References)
 
 > [Go back to the top](https://github.com/WillyTrek19/PANG/wiki#pang)
