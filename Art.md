@@ -34,7 +34,9 @@ In alphabetic order:
 ![Players](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Player.png?raw=true)~
 
 # Level Analysis
-Each level has a different background based on one part 
+Each level has the same background based on one real representative location in the world; however they vary from stage to stage in the timezone:
+* 1st. Morning: They look like normal landscapes of the zone. Probably done to better represent the new location, as these backgrounds are the first thing the players sees when they enter a new level.
+* 2nd. Afternoon: There's a predominance in 
 
 |   Level (Real location)   |    Backgrounds    |
 |:---------:|:-----------------:|
