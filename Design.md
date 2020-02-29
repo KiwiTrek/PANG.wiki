@@ -36,19 +36,13 @@ On all levels you can find a variety things in common:
 
 + Power-ups can drop from a ball when it is killed. Each power-up does a different thing:
 
-⋅⋅⋅Double Wire: a twin harpoon that allows two shots at once.⋅⋅
-
-⋅⋅⋅Power Wire: a grappling hook that stays attached to the ceiling or block for a short period of time. This time can be decreased by rapidly pressing the shoot button.⋅⋅
-
-⋅⋅⋅Vulcan Missile: a high-caliber gun that works much like a machine gun allowing rapid shots.⋅⋅
-
-⋅⋅⋅Force field: Item that allows the player to take a hit and not die from it, killing the ball but losing the force field.⋅⋅
-
-⋅⋅⋅Hourglass: Item that slows the balls down.⋅⋅
-
-⋅⋅⋅Clock: Item which stops the balls for a short time.⋅⋅
-
-⋅⋅⋅Dynamite: Item that pops all of the balloons down to their smallest size simultaneously.⋅⋅
+- Double Wire: a twin harpoon that allows two shots at once.
+- Power Wire: a grappling hook that stays attached to the ceiling or block for a short period of time. This time can be decreased by rapidly pressing the shoot button.
+- Vulcan Missile: a high-caliber gun that works much like a machine gun allowing rapid shots.
+- Force field: Item that allows the player to take a hit and not die from it, killing the ball but losing the force field.
+- Hourglass: Item that slows the balls down.
+- Clock: Item which stops the balls for a short time.
+- Dynamite: Item that pops all of the balloons down to their smallest size simultaneously.
 
 Something to note is that there is no ammunition limit to any weapon.
 
