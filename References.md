@@ -20,6 +20,7 @@ These are the webpages from which we extracted information from.
 # ROMs & Ripping
 * https://www.retrogames.cc/arcade-games/pang-world.html
 * https://www.emuparadise.me/M.A.M.E._-_Multiple_Arcade_Machine_Emulator_ROMs/Pang_(World)/15276
+* https://www.youtube.com/watch?v=7kMhOASjN8w&list=PLX9R3E_Pz-fa6lxRF6ulzIoGA2RysViNt
 * https://e2j.net/downloads.html
 * https://www.spriters-resource.com/arcade/pangbusterbrospompingworld/
 
