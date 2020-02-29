@@ -32,9 +32,11 @@ Balls of 3 different colors, they are the main enemy of the game and the color i
 
 ![Balls](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Balloons.png?raw=true)
 
-### Blocks
+### Crystals & Stairs
 
-Blocks have a different layout each level. Some blocks disappear after being shot, others do not, and there is a third type that are hidden and can reveal bonuses.
+Blocks of crystal have a different layout each level. Some blocks disappear after being shot, others do not, and there is a third type that are hidden and can reveal bonuses.
+
+Depending on the level there are also some stairs wich can help the player reach higher crystal platforms. A useful thing to know is that if the player is going up the stairs and is "inside" the crystal block, he/she can shoot through the block.
 
 ### Enemies
 
@@ -59,9 +61,8 @@ Something to note is that there is no ammunition limit to any weapon.
 At a certain point in the stage, a food item will drop down that is worth several hundred (or thousand in the later stages) bonus points. These are different and of increasing value, until a 48,000-point cake slice is reached; thereafter the bonuses are all cake slices, alternating between 48,000 and 50,000 points.
 
 ------------------
-what events need to be raised, and what actions are fired for each event? It may be useful to break the objects down into
-subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects
-(walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller
+
+room objects (walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller
 objects etc.
 
 
