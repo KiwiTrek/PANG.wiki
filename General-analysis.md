@@ -20,6 +20,16 @@ The fact that it upgraded from the original source of the game made it become it
 # Technical Profile
 uwu
 # The history: From conception to legacy
+Mitchell Corporation originally started on 1960 as a importation and exportation business for different videogame companies. However they quickly started developing their own games, such as _Pang!_ and _Puzzle Loop_ later on.
+
+![CompanyLogo]()
+
+Pang's game mechanics are actually not originally from this game; but from a much older videogame called _Cannon Ball_ by Hudson Soft, released in 1983 for the MSX Japanese and the ZX Spectrum (by the name of _Bubble Buster_). Six years later, Mitchell Corp. probably inspired by it, released their own version.
+
+![CannonBall](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Tech%20%26%20History/BubbleBuster.png)
+
+It was well recieved by several magazines of the time, giving it almost perfect scores and regarding it as one of the best games at the time. As it was getting popular, Ocean Software and Hudson Soft itself, in 1990, started creating different versions for the TurboGrafx-CD, Game Boy, ZX Spectrum, Commodore 64, Amstrad CPC, Amiga, Atari ST and their own created hardware.
+
 > [Go back to the top](https://github.com/WillyTrek19/PANG/wiki/General-analysis#page-content)
 
 > [Return Home](https://github.com/WillyTrek19/PANG/wiki)
