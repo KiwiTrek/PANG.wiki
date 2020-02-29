@@ -18,7 +18,30 @@ The fact that it upgraded from the original source of the game made it become it
 |Pirate Pop Plus|You control Pete Jr, a sailor that has to save his town's villagers from the evil doings of the Bubble Pirate. It's visuals tries to reflect the one of the original Game Boy from Nintendo, with different tonalities of green; and its main different mechanic is gravity-shifting, as it randomly changes around the 4 walls of the stage.|![Pirate](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Tech%20%26%20History/Pirate-Pop-Plus-2.jpg)|
 |Super Nasu|It's not a videogame by itself, but a side minigame included in the videogame Yume Nikki -Dream Diary-. You control Nasu, an alien-like creature with a ray-gun with the objective of destroying pastries and orange-slices, with the ocasional eggplant that grants you an extra life. It doesn't have an objective other than getting a high-score; however it's very reminiscent of the original Nasu as its only background is a red-colored Mount Fuji, like the first level of the game.|![YumeNikki](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Tech%20%26%20History/SuperNasu.jpg)
 # Technical Profile
-uwu
+* CPU: Z80 (Encrypted Kabuki Model) @ 8 MHz
+* 68K RAM: 64 KB Work RAM + 192 KB VRAM(Shadow)
+* PPU: 192 KB VRAM + 16 KB Cache RAM
+* Z80 RAM: 2 KB Work RAM
+* Sound:
+  * Type: Amplified Mono (One Channel)
+  * Chips:
+    * MSM6295 @ 8 kHz
+    * YM2413 @ 3.579545 MHz
+
+![CPU](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Tech%20%26%20History/Chip.png)
+
+* Monitor:
+  * Type: Raster (Standard Resolution)
+  * CRT: Color
+    * Palette: 65,536
+    * Total quantity onscreen: 4096
+    * Profundity: 16 bit
+  * Orientation: Horizontal
+  * Sprite size: 16x16, 16 colors (15 + 1 transparent)
+* Cabinet: Upright (Standard)
+
+![The Cabinet](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Tech%20%26%20History/The%20machiiiiine.jpg)
+
 # The history: From conception to legacy
 Mitchell Corporation originally started on 1960 as a importation and exportation business for different videogame companies. However they quickly started developing their own games, such as _Pang!_ and _Puzzle Loop_ later on.
 
@@ -28,7 +51,7 @@ Pang's game mechanics are actually not originally from this game; but from a muc
 
 ![CannonBall](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Tech%20%26%20History/BubbleBuster.png)
 
-It was well recieved by several magazines of the time, giving it almost perfect scores and regarding it as one of the best games at the time. As it was getting popular, Ocean Software and Hudson Soft itself, in 1990, started creating different versions for the TurboGrafx-CD, Game Boy, ZX Spectrum, Commodore 64, Amstrad CPC, Amiga, Atari ST and their own created hardware.
+It was well recieved by several magazines of the time, giving it almost perfect scores and regarding it as one of the best games at the time. As it was getting popular, Ocean Software and Hudson Soft itself, in 1990, started creating different versions for the TurboGrafx-CD, Game Boy, ZX Spectrum, Commodore 64, Amstrad CPC, Amiga, Atari ST and their own created consoles.
 
 ![The Machine](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Controls/Arcade%20Machine.png)
 
