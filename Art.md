@@ -1,7 +1,8 @@
 # Page Content
 * [Mood Analysis]()
-* [Spritesheets](https://github.com/WillyTrek19/PANG/wiki/Art/_edit#spritesheets)
-* [Analysis of each level]()
+* [Spritesheets](https://github.com/WillyTrek19/PANG/wiki/Art#spritesheets)
+* [Analysis of each level](https://github.com/WillyTrek19/PANG/wiki/Art#level-analysis)
+* [Other Assets](https://github.com/WillyTrek19/PANG/wiki/Art#other-assets)
 # Mood Analysis
 # Spritesheets
 We have collected all of the game's sprites and edited them with transparent background to make their usage easier.
@@ -60,6 +61,7 @@ Overall they all achieve the same purpose of representing beautifully the locati
 |Mayan Ruins (Chichén Itzá, Mexico)|![Mayan RuinsBG1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_43.png?raw=true) ![Mayan RuinsBG2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_44.png?raw=true)![Mayan RuinsBG3](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_45.png?raw=true)|
 |Antarctica (Antarctica, Arctic Circle)|![AntarcticaBG1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_46.png?raw=true)  ![AntarcticaBG2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_47.png?raw=true) ![AntarcticaBG3](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_48.png?raw=true) |
 |Easter Island (Easter Island, South Pacific)|![Easter IslandBG1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_49.png?raw=true) ![Easter IslandBG2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_50.png?raw=true) |
+# Other Assets
 
 Sadly, not everything was available online, so we had to extract many other elements by ourselves. These were:
 
