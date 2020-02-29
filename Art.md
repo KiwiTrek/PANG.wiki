@@ -116,7 +116,7 @@ Sadly, not everything was available online, so we had to extract many other elem
 
 [AFKLoop2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/AFKLoopOne.MP4)
 
-*The plane transitions that occur after you complete an area:
+* The plane transitions that occur after you complete an area:
 
 https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Transitions/All%20transitions.wmv
 
