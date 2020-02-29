@@ -31,13 +31,18 @@ The fact that it upgraded from the original source of the game made it become it
 ![CPU](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Tech%20%26%20History/Chip.png)
 
 * Monitor:
-  * Type: Raster (Standard Resolution)
+  * Resolution: Raster, 384 x 224 @ 59.6294 Hz
   * CRT: Color
     * Palette: 65,536
-    * Total quantity onscreen: 4096
-    * Profundity: 16 bit
+    * Total quantity onscreen: 4096 (192 palettes x 16 colors)
+    * Depth: 16 bit (12-bit RGB + 4-bit Brightness)
   * Orientation: Horizontal
-  * Sprite size: 16x16, 16 colors (15 + 1 transparent)
+  * Sprites:
+    * Size: 16x16 px, 16 colors (15 + 1 transparent)
+    * Simultaneously displayable: 256
+  * Tiles:
+    * Sizes: 8x8, 16x16, 32x32 px
+    * Maps: 512x512, 1024 x 1024, 2048 x 2048 px
 * Cabinet: Upright (Standard)
 
 ![The Cabinet](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Tech%20%26%20History/The%20machiiiiine.jpg)
