@@ -26,6 +26,7 @@ Balls of 3 different colours, they are the main enemy of the game and the color 
 ![Balls](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Balloons.png?raw=true)
 
 
+
 # Level Analisis:  difficulty, items / power-ups / enemies. Collision layout.
 
 There are 50 stages divided between 17 locations (levels) around the map, every level having 3 stages, morning, afternoon and night, except for the last level wich only has 2 stages. 
