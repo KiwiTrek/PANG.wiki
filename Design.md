@@ -61,18 +61,13 @@ Something to note is that there is no ammunition limit to any weapon.
 
 At a certain point in the stage, a food item will drop down that is worth several hundred (or thousand in the later stages) bonus points. These are different and of increasing value, until a 48,000-point cake slice is reached; thereafter the bonuses are all cake slices, alternating between 48,000 and 50,000 points.
 
-## Scoring
+### Scoring
 
 At the end of a playthrough or if the player runs out of lives, he/she can insert more coins or end the "run" by introducing his/her name and assigning it to the score the player got throughout the whole run.
 
 The player gains score by aquiring power-ups, food and popping balls. As more balls are popped in quick succession more points are earned.
 
 Something to note is that the dynamite gives the maximum "combo points" for every ball popped.
-
-------------------
-
-scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller
-objects etc.
 
 
 # Level Analysis:  difficulty, items / power-ups / enemies. Collision layout.
