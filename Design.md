@@ -62,6 +62,6 @@ Overall Mount Fuji is an easy level, a many tutorials are, with few intervention
    - Stage 1: Here we are introduced to the concept of stairs and vertical movement, all previous stages were 100% horizontal movement, in this stage there are 2 unbreakable platforms dividing the horizontal movement of the level so the stairs is our only way to go to the other side, of course the level can be done either way using only 1 side of the screen because of the lack of any other obstacles.
    - Stage 2: 
 
-> [Go back to the top]()
+> [Go back to the top](https://github.com/WillyTrek19/PANG/wiki/Design/#page-content)
 
 > [Return Home](https://github.com/WillyTrek19/PANG/wiki)
