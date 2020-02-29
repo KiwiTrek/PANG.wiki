@@ -15,7 +15,6 @@ The controls of Pang are the following:
 They are identical for the second player if there is a second player playing the game
 
 ![ControlLayout](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Controls/Pang_Controls.png?raw=true)
-![ArcadeMachineLayout](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Controls/Arcade%20Machine.png)
 
 # Gameplay
 
