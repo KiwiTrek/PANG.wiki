@@ -1,7 +1,7 @@
 # Page Content
 * [Narrative Structure]()
 * [Controls](https://github.com/WillyTrek19/PANG/wiki/Design#controls)
-* [Gameplay]()
+* [Gameplay](https://github.com/WillyTrek19/PANG/wiki/Design#gameplay)
 * [Level Analysis:  difficulty, items / power-ups / enemies. Collision layout.]()
 # Narrative structure
 
