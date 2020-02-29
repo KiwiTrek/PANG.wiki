@@ -110,7 +110,7 @@ Sadly, not everything was available online, so we had to extract many other elem
 
 ![24](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art%20gifs/25.gif?raw=true)
 
-*Right after starting the game, as long as the player doesn't "insert a coin", the game will continuously loop these two videos:
+* Right after starting the game, as long as the player doesn't "insert a coin", the game will continuously loop these two videos:
 
 [AFKLoop1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/AFKLoopOne.MP4)
 
