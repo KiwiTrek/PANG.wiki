@@ -22,13 +22,17 @@ uwu
 # The history: From conception to legacy
 Mitchell Corporation originally started on 1960 as a importation and exportation business for different videogame companies. However they quickly started developing their own games, such as _Pang!_ and _Puzzle Loop_ later on.
 
-![CompanyLogo]()
+![CompanyLogo](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Tech%20%26%20History/193079-mit_logo.png)
 
 Pang's game mechanics are actually not originally from this game; but from a much older videogame called _Cannon Ball_ by Hudson Soft, released in 1983 for the MSX Japanese and the ZX Spectrum (by the name of _Bubble Buster_). Six years later, Mitchell Corp. probably inspired by it, released their own version.
 
 ![CannonBall](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Tech%20%26%20History/BubbleBuster.png)
 
 It was well recieved by several magazines of the time, giving it almost perfect scores and regarding it as one of the best games at the time. As it was getting popular, Ocean Software and Hudson Soft itself, in 1990, started creating different versions for the TurboGrafx-CD, Game Boy, ZX Spectrum, Commodore 64, Amstrad CPC, Amiga, Atari ST and their own created hardware.
+
+![The Machine](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Controls/Arcade%20Machine.png)
+
+After its release, several sequels and spiritual successors were created, of which we can include _Super Buster Bros. (Super Pang)_, _Pang! 3 (Buster Buddies)_, _Mighty! Pang_, _Pang: Magical Michael_, _Pang Adventures_ and the previously listed games.
 
 > [Go back to the top](https://github.com/WillyTrek19/PANG/wiki/General-analysis#page-content)
 
