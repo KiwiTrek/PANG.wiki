@@ -4,6 +4,7 @@ We have collected all of the game's sprites and edited them with transparent bac
 ## Index
 * [Spritesheets](https://github.com/WillyTrek19/PANG/wiki/Art/_edit#spritesheets)
 # Spritesheets
+In alphabetic order: 
 * Animals:
 
 ![Animals](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Animals.png?raw=true)
