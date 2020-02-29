@@ -32,7 +32,7 @@ On all levels you can find a variety things in common:
 
 + Blocks have a different layout each level. Some blocks disappear after being shot, others do not, and there is a third type that are hidden and can reveal bonuses.
 
-+ Enemies appear after a while (depending on the level it takes less time) start appearing
++ Enemies appear after a while (depending on the level it takes less time) to annoy the player. The majority of them are only there to block the player's shot and if they hit the player, the player won't be able to shoot for 4 seconds. There is also a crab that can block a shot like all the other ones but, the crab will also hit any ball on it's way.
 
 If we understand an object as a thing we can touch and see, the only objects that exist in the game are,
 Power-ups, Enemies, balls, blocks
