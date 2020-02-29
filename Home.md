@@ -2,7 +2,7 @@
 
 Pang (also known as Buster Bros.) is a videogame created in 1989 by Mitchell Corporation that consists in two players cooperating in destroying various bubbles bouncing around the screen.
 
-In this project, we extracted its assets to recreate this game using the SDL library
+In this project, we extracted its assets to recreate this game using C++ and the SDL library.
 
 ![Screenshot](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Screenshots/Screenshot.png)
 # Who are we?
