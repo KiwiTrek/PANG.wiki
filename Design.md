@@ -1,10 +1,10 @@
-# Narrative structure: 
+# Narrative structure
 
 The game has little to no background story, Pang’s one consisting on two brothers traveling around the world fighting deathly balls that suddenly appear from the sky.
 As you can see, the games strong point isnt its lore, which probably was made up on the spot; but at that time it was enough, due to its arcade nature, which by itself didnt usually focus on storytelling.
  
 
-# Controls:
+# Controls
 
 The controls of Pang are the following:
 + If the player presses the start button the game will start, initially asking for a coin and afterwards letting the player select a level
@@ -17,7 +17,7 @@ They are identical for the second player if there is a second player playing the
 ![ControlLayout](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Controls/Pang_Controls.png?raw=true)
 
 
-# Gameplay:
+# Gameplay
 
 The player's objective is to "win the game" and to achieve this on each level is as easy as to destroy all the balls. The game, to prevent that, implements some rules from the start of the game:
 1. If the player touches a ball (without any power-up), he/she will lose a live and start over the level if the player has some lives after losing this one.
