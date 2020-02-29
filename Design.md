@@ -73,9 +73,7 @@ At a certain point in the stage, a food item will drop down that is worth severa
 
 ## Scoring
 
-At the end of a playthrough or if the player runs out of lives, he/she can insert more coins or end the "run" by introducing his/her name and assigning it to the score the player got throughout the whole run.
-
-The player gains score by aquiring power-ups, food and popping balls. As more balls are popped in quick succession more points are earned.
+At the end of a playthrough or if the player runs out of lives, he/she can insert more coins or end the "run" by introducing his/her name and assigning it to the score the player got throughout the whole run. The player gains score by aquiring power-ups, food and popping balls. As more balls are popped in quick succession more points are earned.
 
 Something to note is that the dynamite gives the maximum "combo points" for every ball popped.
 
