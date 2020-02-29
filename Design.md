@@ -20,6 +20,7 @@ They are identical for the second player if there is a second player playing the
 # Gameplay
 
 The goal of the game is to go through all the levels by surviving and destroying all the balls on each level. The player (or players if two people are playing) is playing as the Buster Brothers, two kids that use a harpoon to destroy the balls terrorizing Earth's most famous landmarks. The game implements some rules from the start of the game:
+
 1. If the player touches a ball (without any power-up), he/she will lose a live and start over the level if the player has some lives after losing this one.
 2. If the time reaches 000, the game will count it as a loss and will have the same consequences as if the player had touched a ball.
 
@@ -29,7 +30,7 @@ Balls of 3 different colors, they are the main enemy of the game and the color i
 
 ![Balls](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Balloons.png?raw=true)
 
-If we understand and object as a thing we can touch and see, the only objects that exist in the game are,
+If we understand an object as a thing we can touch and see, the only objects that exist in the game are,
 Power-ups, Enemies, balls, blocks
 
 What objects need to be defined, what events need to be raised,
