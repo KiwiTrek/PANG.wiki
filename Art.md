@@ -122,6 +122,12 @@ https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Transitions/All%20trans
 
 All the individual transitions can be found [here](https://github.com/WillyTrek19/PANG/tree/master/Wiki/Art/Transitions).
 
+* The map, the countdown, and the pointer:
+
+[Map](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/MapV1.png?raw=true)
+
+
+
 > [Go back to the top](https://github.com/WillyTrek19/PANG/wiki/Art#page-content)
 
 > [Return Home](https://github.com/WillyTrek19/PANG/wiki)
