@@ -8,3 +8,4 @@
 # Technical Profile
 # The history: From conception to legacy
 > [Go back to the top](https://github.com/WillyTrek19/PANG/wiki/General-analysis#page-content)
+> [Return Home](https://github.com/WillyTrek19/PANG/wiki)
