@@ -91,3 +91,7 @@ For the complete folder, click [here](https://github.com/WillyTrek19/PANG/tree/m
 |[Undefined 3](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Undefined/pang-016.wav)|Another victory sounding effect. Probably related to obtaining a collectible or an item; though never heard during the main game.
 |[Undefined 4](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Undefined/pang-017.wav)|A singular tick noise, very similar to the shot of the Vulcan Missile hitting the ceiling; but lower.|
 |[Undefined 5](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sound/SFX/Undefined/pang-018.wav)|A long buzzing sound, probably signaling something not possible to be done.|
+
+> [Go back to the top](https://github.com/WillyTrek19/PANG/wiki/Audio-%28OST-%26-SFX%29#page-content)
+
+> [Return Home](https://github.com/WillyTrek19/PANG/wiki)
