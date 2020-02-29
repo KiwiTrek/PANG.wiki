@@ -19,7 +19,7 @@ They are identical for the second player if there is a second player playing the
 
 # Gameplay:
 
-The player's objective is to "win the game" and to achieve this on each level is as easy as to destroy all the balls. The game, to prevent that it implements some rules from the start of the game:
+The player's objective is to "win the game" and to achieve this on each level is as easy as to destroy all the balls. The game, to prevent that, implements some rules from the start of the game:
 1. If the player touches a ball (without any power-up), he/she will lose a live and start over the level if the player has some lives after losing this one.
 2. If the time reaches 000, the game will count it as a loss and will have the same consequences as if the player had touched a ball.
 
