@@ -44,16 +44,16 @@ In alphabetic order:
 |Ayers Rock| |![Ayers RockBG1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_13.png?raw=true) ![Ayers RockBG2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_14.png?raw=true) ![Ayers RockBG3](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_15.png?raw=true) |
 |Taj Mahal| |![Taj MahalBG1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_16.png?raw=true) ![Taj MahalBG2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_17.png?raw=true) ![Taj MahalBG3](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_18.png?raw=true) |
 |Leningrad| |![LeningradBG1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_19.png?raw=true) ![LeningradBG2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_20.png?raw=true) ![LeningradBG3](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_21.png?raw=true) |
-|Paris| |![ParisBG1]() ![ParisFG1]() ![ParisBG2]() ![ParisFG2]() ![ParisBG3]() ![ParisFG3]()|
-|London| |![LondonBG1]() ![LondonFG1]() ![LondonBG2]() ![LondonFG2]() ![LondonBG3]() ![LondonFG3]()|
-|Barcelona| |![BarcelonaBG1]() ![BarcelonaFG1]() ![BarcelonaBG2]() ![BarcelonaFG2]() ![BarcelonaBG3]() ![BarcelonaFG3]()|
-|Athens| |![AthensBG1]() ![AthensFG1]() ![AthensBG2]() ![AthensFG2]() ![AthensBG3]() ![AthensFG3]()|
-|Egypt| |![EgyptBG1]() ![EgyptFG1]() ![EgyptBG2]() ![EgyptFG2]() ![EgyptBG3]() ![EgyptFG3]()|
-|Kenya| |![KenyaBG1]() ![KenyaFG1]() ![KenyaBG2]() ![KenyaFG2]() ![KenyaFG2]() ![KenyaFG2]()|
-|New York| |![New YorkBG1]() ![New YorkFG1]() ![New YorkBG2]() ![New YorkFG2]() ![New YorkBG3]() ![New YorkFG3]()|
-|Mayan Ruins| |![Mayan RuinsBG1]() ![Mayan RuinsFG1]() ![Mayan RuinsBG2]() ![Mayan RuinsFG2]() ![Mayan RuinsBG3]() ![Mayan RuinsFG3]()]|
-|Antarctica| |![AntarcticaBG1]() ![AntarcticaFG1]() ![AntarcticaBG2]() ![AntarcticaFG2]() ![AntarcticaBG3]() ![AntarcticaFG3]()|
-|Easter Island| |![Easter IslandBG1]() ![Easter IslandFG1]() ![Easter IslandBG2]() ![Easter IslandFG2]() ![Easter IslandBG3]() ![Easter IslandFG3]()|
+|Paris| |![ParisBG1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_22.png?raw=true) ![ParisBG2]() ![ParisBG3]() |
+|London| |![LondonBG1]() ![LondonBG2]() ![LondonBG3]() |
+|Barcelona| |![BarcelonaBG1]() ![BarcelonaBG2]() ![BarcelonaBG3]() |
+|Athens| |![AthensBG1]() ![AthensBG2]() ![AthensBG3]() |
+|Egypt| |![EgyptBG1]() ![EgyptBG2]() ![EgyptBG3]() |
+|Kenya| |![KenyaBG1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_37.png?raw=true) ![KenyaBG2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_38.png?raw=true) ![KenyaBG3](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_39.png?raw=true) |
+|New York| |![New YorkBG1]() ![New YorkBG2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_40.png?raw=true) ![New YorkBG3](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_41.png?raw=true) |
+|Mayan Ruins| |![Mayan RuinsBG1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_42.png?raw=true) ![Mayan RuinsBG2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_44.png?raw=true)![Mayan RuinsBG3](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_45.png?raw=true)|
+|Antarctica| |![AntarcticaBG1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_46.png?raw=true)  ![AntarcticaBG2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_47.png?raw=true) [AntarcticaBG3](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_48.png?raw=true) |
+|Easter Island| |![Easter IslandBG1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_49.png?raw=true) ![Easter IslandBG2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_50.png?raw=true) |
 
 > [Go back to the top](https://github.com/WillyTrek19/PANG/wiki/Art#page-content)
 
