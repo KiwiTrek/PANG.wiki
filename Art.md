@@ -26,4 +26,6 @@ Backgrounds:
 
 -Players:
 
-![Players](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Player.png?raw=true)
+![Players](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Player.png?raw=true)~
+
+> [Return Home]()
