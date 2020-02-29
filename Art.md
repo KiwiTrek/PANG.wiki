@@ -126,6 +126,33 @@ All the individual transitions can be found [here](https://github.com/WillyTrek1
 
 [Map](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/MapV1.png?raw=true)
 
+[Countdown](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Countdown%20gif.gif?raw=true)
+
+[Pointer1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Select.png?raw=true)
+
+[Pointer2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Select2.png?raw=true)
+
+* The [credits scene](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Credits.wmv) and [a loop used when the player has to input their name on the scoreboard](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/CreditsLoop.MP4).
+
+* The game's main font:
+
+[Font](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Font.png?raw=true)
+
+* Some various texts with a unique font:
+
+[Ready](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Ready.png?raw=true)
+
+[Time over](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/TimeOver.png?raw=true)
+
+[Game over](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/GameOver.png?raw=true)
+
+* These specific bricks that appear when you are hit:
+
+[BricksOnHit](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Hit.png?raw=true)
+
+* And, at last, the game's timer, which also uses a unique font:
+
+[Timer](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Timer.png?raw=true)
 
 
 > [Go back to the top](https://github.com/WillyTrek19/PANG/wiki/Art#page-content)
