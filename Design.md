@@ -19,13 +19,22 @@ They are identical for the second player if there is a second player playing the
 
 # Gameplay:
 
+The player's objective is to "win the game" and to achieve this on each level is as easy as to destroy all the balls. The game, to prevent that it implements some rules from the start of the game:
+1. If the player touches a ball (without any power-up), he/she will lose a live and start over the level if the player has some lives after losing this one.
+2. If the time reaches 000, the game will count it as a loss and will have the same consequences as if the player had touched a ball.
+
 On all levels you can find a variety things in common:
 
 Balls of 3 different colours, they are the main enemy of the game and the color itself doesn't affect the gameplay, its just a visual thing. The balls come in 4 different sizes and upon shooting at a big one it splits into two smaller ones. If the player does this two more times the ball will split into two balls of the smallest size which, upon shooting again will die.
 
 ![Balls](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Balloons.png?raw=true)
 
-
+Describe the mechanics of how the player actually plays the game. What rules
+does the game implement? What objects need to be defined, what events need to be raised,
+and what actions are fired for each event? It may be useful to break the objects down into
+subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects
+(walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller
+objects etc.
 
 # Level Analisis:  difficulty, items / power-ups / enemies. Collision layout.
 
