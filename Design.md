@@ -44,19 +44,21 @@ Enemies appear after a while (depending on the level it takes less time) to anno
 
 Power-ups can drop from a ball when it is killed. Each power-up does a different thing:
 
-- Double Wire: a twin harpoon that allows two shots at once.
-- Power Wire: a grappling hook that stays attached to the ceiling or block for a short period of time. This time can be decreased by rapidly pressing the shoot button.
-- Vulcan Missile: a high-caliber gun that works much like a machine gun allowing rapid shots.
-- Force field: Item that allows the player to take a hit and not die from it, killing the ball but losing the force field.
-- Hourglass: Item that slows the balls down.
-- Clock: Item which stops the balls for a short time.
-- Dynamite: Item that pops all of the balloons down to their smallest size simultaneously.
++ Double Wire: a twin harpoon that allows two shots at once.
++ Power Wire: a grappling hook that stays attached to the ceiling or block for a short period of time. This time can be decreased by rapidly pressing the shoot button.
++ Vulcan Missile: a high-caliber gun that works much like a machine gun allowing rapid shots.
++ Force field: Item that allows the player to take a hit and not die from it, killing the ball but losing the force field.
++ Hourglass: Item that slows the balls down.
++ Clock: Item which stops the balls for a short time.
++ Dynamite: Item that pops all of the balloons down to their smallest size simultaneously.
 
 Something to note is that there is no ammunition limit to any weapon.
 
-If we understand an object as a thing we can touch and see, the only objects that exist in the game are,
-Power-ups, Enemies, balls, blocks
+### Food
 
+At a certain point in the stage, a food item will drop down that is worth several hundred (or thousand in the later stages) bonus points. These are different and of increasing value, until a 48,000-point cake slice is reached; thereafter the bonuses are all cake slices, alternating between 48,000 and 50,000 points.
+
+------------------
 what events need to be raised, and what actions are fired for each event? It may be useful to break the objects down into
 subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects
 (walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller
