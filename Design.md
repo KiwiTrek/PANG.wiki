@@ -24,7 +24,7 @@ The goal of the game is to go through all the levels by surviving and destroying
 1. If the player touches a ball (without any power-up), he/she will lose a live and start over the level if the player has some lives after losing this one.
 2. If the time reaches 000, the game will count it as a loss and will have the same consequences as if the player had touched a ball.
 
-On all levels you can find a variety things in common:
+## On all levels you can find a variety things in common:
 
 + Balls of 3 different colors, they are the main enemy of the game and the color itself doesn't affect the gameplay, its just a visual thing. The balls come in 4 different sizes and upon shooting at a big one it splits into two smaller ones. If the player does this two more times the ball will split into two balls of the smallest size which, upon shooting again will die.
 
