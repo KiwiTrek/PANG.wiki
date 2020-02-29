@@ -19,7 +19,7 @@ In this project, we extracted its assets to recreate this game using C++ and the
 ### The bois
 ![The Squad](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Header/Photos/The%20Smol%20Bois.jpg)
 
-## Index
+# Index
 
 You can check the other pages of the Wiki by clicking on the names below.
 
