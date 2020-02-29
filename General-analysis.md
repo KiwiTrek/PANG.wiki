@@ -32,7 +32,7 @@ It was well recieved by several magazines of the time, giving it almost perfect 
 
 ![The Machine](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Controls/Arcade%20Machine.png)
 
-After its release, several sequels and spiritual successors were created, of which we can include _Super Buster Bros. (Super Pang)_, _Pang! 3 (Buster Buddies)_, _Mighty! Pang_, _Pang: Magical Michael_, _Pang Adventures_ and the previously listed games.
+After its release, several sequels, spiritual successors and reminiscent minigames were created, of which we can include _Super Buster Bros. (Super Pang)_, _Pang! 3 (Buster Buddies)_, _Mighty! Pang_, _Pang: Magical Michael_, _Pang Adventures_ and the previously listed games.
 
 > [Go back to the top](https://github.com/WillyTrek19/PANG/wiki/General-analysis#page-content)
 
