@@ -24,25 +24,33 @@ The goal of the game is to go through all the levels by surviving and destroying
 1. If the player touches a ball (without any power-up), he/she will lose a live and start over the level if the player has some lives after losing this one.
 2. If the time reaches 000, the game will count it as a loss and will have the same consequences as if the player had touched a ball.
 
-## On all levels you can find a variety things in common:
+On all levels you can find a variety things in common:
 
-### Balls
+## Balls
 
 Balls of 3 different colors, they are the main enemy of the game and the color itself doesn't affect the gameplay, its just a visual thing. The balls come in 4 different sizes and upon shooting at a big one it splits into two smaller ones. If the player does this two more times the ball will split into two balls of the smallest size which, upon shooting again will die.
 
 ![Balls](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Balloons.png?raw=true)
 
-### Crystals & Stairs
+## Crystals & Stairs
 
 Blocks of crystal have a different layout each level. Some blocks disappear after being shot, others do not, and there is a third type that are hidden and can reveal bonuses. All of these blocks are always on the same spot of the level and are not random.
 
 Depending on the level there are also some stairs wich can help the player reach higher crystal platforms. A useful thing to know is that if the player is going up the stairs and is "inside" the crystal block, he/she can shoot through the block.
 
-### Enemies
+## Animals
 
-Enemies appear after a while (depending on the level it takes less time) to annoy the player. The majority of them are only there to block the player's shot and if they hit the player, the player won't be able to shoot for 4 seconds. There is also a crab that can block a shot like all the other ones but, the crab will also hit any ball on it's way.
+Animals appear after a while (depending on the level it takes less time) to mostly annoy the player. The majority of them are only there to block the player's shots and if they hit the player, the player won't be able to shoot for 4 seconds.
 
-### Power-ups
++ Humming-bird: One of the animals that can hit balls and not the player. Goes in a straight line and has two health.
++ Crab: The other animal that can hit the balls and not the player. Tries to get to the player and has two health.
++ Owl: One of the animals that can hit the player. Goes in a straight line and has two health.
++ Bird: Another animal that can hit the player. Goes in a circle around the center of the level and has two health.
++ Hermit crab: The last of the animals that can hit the player. Spawns on the ground and climbs to the ceiling to fall on top of the player. Has one health.
+
+![Animals](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Animals.png?raw=true)
+
+## Power-ups
 
 Power-ups can drop from a ball when it is killed. Each power-up does a different thing:
 
@@ -53,15 +61,17 @@ Power-ups can drop from a ball when it is killed. Each power-up does a different
 + Hourglass: Item that slows the balls down.
 + Clock: Item which stops the balls for a short time.
 + Dynamite: Item that pops all of the balloons down to their smallest size simultaneously.
-+ 1-up: Item which gives the player one life permanently.
++ Extra life: Item that appears after destroying all the blocks of certain stages (first one is). Sometimes appears after popping some balloons. You can also get lifes reaching certain scores (20.000, 100.00 points…)
 
 Something to note is that there is no ammunition limit to any weapon.
 
-### Food
+## Food
 
 At a certain point in the stage, a food item will drop down that is worth several hundred (or thousand in the later stages) bonus points. These are different and of increasing value, until a 48,000-point cake slice is reached; thereafter the bonuses are all cake slices, alternating between 48,000 and 50,000 points.
 
-### Scoring
+![Food](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Food.png?raw=true)
+
+## Scoring
 
 At the end of a playthrough or if the player runs out of lives, he/she can insert more coins or end the "run" by introducing his/her name and assigning it to the score the player got throughout the whole run.
 
