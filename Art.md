@@ -82,35 +82,33 @@ Sadly, not everything was available online, so we had to extract many other elem
 
 ![10](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/10.wmv)
 
-![11](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/11.png?raw=true)
+![11](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/12.wmv)
 
-![12](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/12.wmv)
+![12](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/13.png?raw=true)
 
-![13](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/13.png?raw=true)
+![13](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/14.wmv)
 
-![14](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/14.wmv)
+![14](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/15.png?raw=true)
 
-![15](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/15.png?raw=true)
+![15](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/16.png?raw=true)
 
-![16](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/16.png?raw=true)
+![16](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/17.wmv)
 
-![17](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/17.wmv)
+![17](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/18.png?raw=true)
 
-![18](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/18.png?raw=true)
+![18](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/19.wmv)
 
-![19](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/19.wmv)
+![19](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/20.png?raw=true)
 
-![20](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/20.png?raw=true)
+![20](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/21.wmv)
 
-![21](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/21.wmv)
+![21](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/22.png?raw=true)
 
-![22](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/22.png?raw=true)
+![22](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/23.wmv)
 
-![23](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/23.wmv)
+![23](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/24.png?raw=true)
 
-![24](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/24.png?raw=true)
-
-![25](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/25.wmv)
+![24](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art/25.wmv)
 
 > [Go back to the top](https://github.com/WillyTrek19/PANG/wiki/Art#page-content)
 
