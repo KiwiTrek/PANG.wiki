@@ -55,6 +55,10 @@ In alphabetic order:
 |Antarctica| |![AntarcticaBG1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_46.png?raw=true)  ![AntarcticaBG2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_47.png?raw=true) ![AntarcticaBG3](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_48.png?raw=true) |
 |Easter Island| |![Easter IslandBG1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_49.png?raw=true) ![Easter IslandBG2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Levels/Arcade---Pang-Buster-Bros-Pomping-World---Backgrounds_50.png?raw=true) |
 
+Sadly, not everything was available online, so we had to extract many other elements by ourselves. These were:
+
+
+
 > [Go back to the top](https://github.com/WillyTrek19/PANG/wiki/Art#page-content)
 
 > [Return Home](https://github.com/WillyTrek19/PANG/wiki)
