@@ -1,8 +1,8 @@
 # Page Content
-- [Genre]()
-- [Games like Pang]()
-- [Technical Profile]()
-- [The history: From conception to legacy]()
+- [Genre](https://github.com/WillyTrek19/PANG/wiki/General-analysis#genre)
+- [Games like Pang](https://github.com/WillyTrek19/PANG/wiki/General-analysis#games-like-pang)
+- [Technical Profile](https://github.com/WillyTrek19/PANG/wiki/General-analysis#technical-profile)
+- [The history: From conception to legacy](https://github.com/WillyTrek19/PANG/wiki/General-analysis#the-history-from-conception-to-legacy)
 # Genre
 # Games like Pang
 # Technical Profile
