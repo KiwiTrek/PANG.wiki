@@ -1,15 +1,10 @@
-# Page Content
-* [Narrative Structure](https://github.com/WillyTrek19/PANG/wiki/Design#narrative-structure)
-* [Controls](https://github.com/WillyTrek19/PANG/wiki/Design#controls)
-* [Gameplay](https://github.com/WillyTrek19/PANG/wiki/Design#gameplay)
-* [Level Analysis:  difficulty, items / power-ups / enemies. Collision layout.](https://github.com/WillyTrek19/PANG/wiki/Design#level-analysis--difficulty-items--power-ups--enemies-collision-layout)
-# Narrative structure
+# Narrative structure: 
 
-The game has little to no background story, Pang’s one consisting on two brothers traveling around the world fighting deathly balls that suddenly appear from the sky.
-As you can see, the games strong point isnt its lore, which probably was made up on the spot; but at that time it was enough, due to its arcade nature, which by itself didnt usually focus on storytelling.
+The game has little to no background story, Pang consist in two brothers traveling around the world fighting deathly balls that suddenly appear from the sky.
+As you can see, the games strong point isn't its lore, which probably was made up on the spot; but at that time it was enough, due to its arcade nature, which by itself didn't usually focus on storytelling.
  
 
-# Controls
+# Controls:
 
 The controls of Pang are the following:
 + If the player presses the start button the game will start, initially asking for a coin and afterwards letting the player select a level
@@ -21,7 +16,8 @@ They are identical for the second player if there is a second player playing the
 
 ![ControlLayout](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Controls/Pang_Controls.png?raw=true)
 
-# Gameplay
+
+# Gameplay:
 
 The player's objective is to "win the game" and to achieve this on each level is as easy as to destroy all the balls. The game, to prevent that, implements some rules from the start of the game:
 1. If the player touches a ball (without any power-up), he/she will lose a live and start over the level if the player has some lives after losing this one.
@@ -33,7 +29,8 @@ Balls of 3 different colors, they are the main enemy of the game and the color i
 
 ![Balls](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Balloons.png?raw=true)
 
-What objects need to be defined, what events need to be raised,
+Describe the mechanics of how the player actually plays the game. What rules
+does the game implement? What objects need to be defined, what events need to be raised,
 and what actions are fired for each event? It may be useful to break the objects down into
 subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects
 (walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller
@@ -48,7 +45,7 @@ Most levels feature common enemies, the balls, different items and upgrades and 
 
 Items drop randomly from enemies or Crystal Platforms.
 
-This games difficulty is heavily affected by RNG or Random  number generator, as a level can be rushed if you get a Vulcan Missile and a Force Field from the start and just spam the trigger, and others
+This games difficulty is heavily affected by RNG or Random  number generator as a level can be rushed if you get a Vulcan Missile and a Force Field from the start and just spam the trigger, other factor that might affect the way you handle difficulty is if you are going for a highscore or not, if you do, factors like using the dynamite or going fot the cakes can handicap your progress, your score will most certainly increase by a lot.
 
 1. Level 1, Mount Fuji:
    - Stage 1: The tutorial level, this level has the peculiarity of not having any animals spawn, logical thing as this level only seems to want you to focus on what these balls are and how they behave, the Item drops are minimal but the full pool of items is available from the start.
@@ -59,8 +56,10 @@ Overall Mount Fuji is an easy level, a many tutorials are, with few intervention
 
 2. Level 2, Mount Keirin:
    - Stage 1: Here we are introduced to the concept of stairs and vertical movement, all previous stages were 100% horizontal movement, in this stage there are 2 unbreakable platforms dividing the horizontal movement of the level so the stairs is our only way to go to the other side, of course the level can be done either way using only 1 side of the screen because of the lack of any other obstacles.
-   - Stage 2: 
+   - Stage 2: This stage spawns a medium ball and a big one and the catch is that we are presented to 3 sets of vertical Crystal platforms that make the behavior of the balls harder to predict, but this can be offset easily by destroying them and this levels becomes almost as easy as the tutorial level but with some extra balls going around
+   - Stage 3: Here things get a bit more tricky, 2 Full size balls spawn from the top on opposite directions, so even though there aren't any movement restricting elements, 2 full sized balls can be really difficult if not careful with dynamites.
 
-> [Go back to the top](https://github.com/WillyTrek19/PANG/wiki/Design/#page-content)
+Mount Keirin starts to pick up some difficulty as elements are introduced and the amount of balls on the screen slowly build up, at this point dynamite are really detrimental to progress, more precisely in the 3rd stage where if you pick up dynamite, both balls will instantly split into tons of small and hard to see/evade ones.
 
-> [Return Home](https://github.com/WillyTrek19/PANG/wiki)
+
+ 
