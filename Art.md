@@ -1,9 +1,9 @@
 # Page Content
-* [Mood Analysis]()
+* [Mood Analysis & Concept Art](https://github.com/WillyTrek19/PANG/wiki/Art#mood-analysis-&-concept-art)
 * [Spritesheets](https://github.com/WillyTrek19/PANG/wiki/Art#spritesheets)
 * [Analysis of each level](https://github.com/WillyTrek19/PANG/wiki/Art#level-analysis)
 * [Other Assets](https://github.com/WillyTrek19/PANG/wiki/Art#other-assets)
-# Mood Analysis
+# Mood Analysis & Concept Art
 # Spritesheets
 We have collected all of the game's sprites and edited them with transparent background to make their usage easier.
 
