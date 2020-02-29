@@ -4,7 +4,7 @@ The game has little to no background story, Pang consist in two brothers traveli
 As you can see, the games strong point isn't its lore, which probably was made up on the spot; but at that time it was enough, due to its arcade nature, which by itself didn't usually focus on storytelling.
  
 
-# Controls:
+# Controls
 
 The controls of Pang are the following:
 + If the player presses the start button the game will start, initially asking for a coin and afterwards letting the player select a level
@@ -17,9 +17,10 @@ They are identical for the second player if there is a second player playing the
 ![ControlLayout](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Controls/Pang_Controls.png?raw=true)
 
 
-# Gameplay:
+# Gameplay
 
-The player's objective is to "win the game" and to achieve this on each level is as easy as to destroy all the balls. The game, to prevent that, implements some rules from the start of the game:
+The goal of the game is to go through all the levels by surviving and destroying all the balls on each level. The player is a kid 
+The game, to prevent that, implements some rules from the start of the game:
 1. If the player touches a ball (without any power-up), he/she will lose a live and start over the level if the player has some lives after losing this one.
 2. If the time reaches 000, the game will count it as a loss and will have the same consequences as if the player had touched a ball.
 
@@ -29,12 +30,15 @@ Balls of 3 different colors, they are the main enemy of the game and the color i
 
 ![Balls](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Balloons.png?raw=true)
 
-Describe the mechanics of how the player actually plays the game. What rules
-does the game implement? What objects need to be defined, what events need to be raised,
+If we understand and object as a thing we can touch and see, the only objects that exist in the game are,
+Power-ups, Enemies, balls
+
+What objects need to be defined, what events need to be raised,
 and what actions are fired for each event? It may be useful to break the objects down into
 subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects
 (walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller
 objects etc.
+
 
 # Level Analysis:  difficulty, items / power-ups / enemies. Collision layout.
 
