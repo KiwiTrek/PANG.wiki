@@ -58,7 +58,7 @@ This games difficulty is heavily affected by RNG or Random  number generator as 
 
 Overall Mount Fuji is an easy level, a many tutorials are, with few interventions from the animals with the gameplay.
 
-##2. Level 2, Mount Keirin:
+## 2. Level 2, Mount Keirin:
    - Stage 1: Here we are introduced to the concept of stairs and vertical movement, all previous stages were 100% horizontal movement, in this stage there are 2 unbreakable platforms dividing the horizontal movement of the level so the stairs is our only way to go to the other side, of course the level can be done either way using only 1 side of the screen because of the lack of any other obstacles.
    - Stage 2: This stage spawns a medium ball and a big one and the catch is that we are presented to 3 sets of vertical Crystal platforms that make the behavior of the balls harder to predict, but this can be offset easily by destroying them and this levels becomes almost as easy as the tutorial level but with some extra balls going around
    - Stage 3: Here things get a bit more tricky, 2 Full size balls spawn from the top on opposite directions, so even though there aren't any movement restricting elements, 2 full sized balls can be really difficult if not careful with dynamites.
