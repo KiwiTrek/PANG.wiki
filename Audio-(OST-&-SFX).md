@@ -1,6 +1,15 @@
+# Page Content
 Here's a list of all the soundfiles found in the game. Some of them haven't been identified as of now. We'll be updating the sounds whenever we know its origin.
 For the complete folder, click [here](https://github.com/WillyTrek19/PANG/tree/master/Wiki/Sound)
-
+## Index
+* [The OST](https://github.com/WillyTrek19/PANG/wiki/Audio-(OST-&-SFX)#the-ost)
+* [The SFX](https://github.com/WillyTrek19/PANG/wiki/Audio-%28OST-%26-SFX%29#the-sfx)
+  * [Initial](https://github.com/WillyTrek19/PANG/wiki/Audio-(OST-&-SFX)#1-initial)
+  * [General Sounds](https://github.com/WillyTrek19/PANG/wiki/Audio-(OST-&-SFX)#2-general-sounds)
+  * [World Map](https://github.com/WillyTrek19/PANG/wiki/Audio-(OST-&-SFX)#3-world-map)
+  * [Power Ups](https://github.com/WillyTrek19/PANG/wiki/Audio-(OST-&-SFX)#4-power-ups)
+  * [Enemies](https://github.com/WillyTrek19/PANG/wiki/Audio-(OST-&-SFX)#5-enemies)
+* [Unused/Undefined](https://github.com/WillyTrek19/PANG/wiki/Audio-(OST-&-SFX)#unusedundefined)
 # The OST
 
 |Track |   Level-Stage  |   Level Screenshot  |
