@@ -26,9 +26,13 @@ The goal of the game is to go through all the levels by surviving and destroying
 
 On all levels you can find a variety things in common:
 
-Balls of 3 different colors, they are the main enemy of the game and the color itself doesn't affect the gameplay, its just a visual thing. The balls come in 4 different sizes and upon shooting at a big one it splits into two smaller ones. If the player does this two more times the ball will split into two balls of the smallest size which, upon shooting again will die.
++ Balls of 3 different colors, they are the main enemy of the game and the color itself doesn't affect the gameplay, its just a visual thing. The balls come in 4 different sizes and upon shooting at a big one it splits into two smaller ones. If the player does this two more times the ball will split into two balls of the smallest size which, upon shooting again will die.
 
 ![Balls](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Balloons.png?raw=true)
+
++ Blocks have a different layout each level. Some blocks disappear after being shot, others do not, and there is a third type that are hidden and can reveal bonuses.
+
++ Enemies appear after a while of 
 
 If we understand an object as a thing we can touch and see, the only objects that exist in the game are,
 Power-ups, Enemies, balls, blocks
