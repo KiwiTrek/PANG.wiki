@@ -34,9 +34,12 @@ In alphabetic order:
 ![Players](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Player.png?raw=true)~
 
 # Level Analysis
-Each level has the same background based on one real representative location in the world; however they vary from stage to stage in the timezone:
-* 1st. Morning: They look like normal landscapes of the zone. Probably done to better represent the new location, as these backgrounds are the first thing the players sees when they enter a new level.
-* 2nd. Afternoon: There's a predominance in 
+From an artistic point of view, there's not much to talk about the levels individually. Each level has the same background based on one real representative location in the world, surrounded with blue colored bricks and, in the case of Antarctica, with snow on the bottom. However they vary from stage to stage in the timezone:
+1. Morning: They look like normal landscapes of the zone. Probably done to better represent the new location, as these backgrounds are the first thing the players sees when they enter a new level. In its foreground, there's a predominance of yellow colors to better contrast with the background.
+2. Afternoon: There's a predominance of warm colors such as red, yellow and orange. The only exceptions are London, which adds a sepia filter; Antarctica, which uses a palette based on dark turquoise and garnet; and Easter Island, which doesn't have one. The foreground features blue colored assets to better contrast with the background.
+3. Night: There's a predominance of dark and cold colors instead such as blue, green or purple, with light yellow to represent light sources or, in the case of the Mayan Ruins, the structure itself. Its foreground is composed predominantly of blue colored platforms.
+
+Overall they all achieve the same purpose of representing beautifully the location the player is currently playing on, and the contrast of platforms makes for a good design choice for a better visual experience
 
 |   Level (Real location)   |    Backgrounds    |
 |:---------:|:-----------------:|
