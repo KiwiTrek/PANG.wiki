@@ -51,10 +51,11 @@ This games difficulty is heavily affected by RNG or Random  number generator, as
    - Stage 1: The tutorial level, this level has the peculiarity of not having any animals spawn, logical thing as this level only seems to want you to focus on what these balls are and how they behave, the Item drops are minimal but the full pool of items is available from the start.
    - Stage 2: Here the player is introduced to the existence of platforms in the game, fun fact the 1st platforms the player is introduced is to the breakable or "crystal" platforms.
    - Stage 3: In this Stage the player sees 2 new things, there are unbreakable platforms and there can be more than 1 ball at the beginning, in stage 1 and 2 the only enemy was a single splitting ball of the biggest size, here we are shown 1 of those and a smaller one of smaller size, the2nd to smallest size.
-   Overall Mount Fuji is an easy level, a many tutorials are, with few interventions from the animals with the gameplay.
+
+Overall Mount Fuji is an easy level, a many tutorials are, with few interventions from the animals with the gameplay.
 
 2. Level 2, Mount Keirin:
-   -Stage 1: Here we are introduced to the concept of stairs and vertical movement, all previous stages were 100% horizontal movement, in this stage there are 2 unbreakable platforms dividing the horizontal movement of the level so the stairs is our only way to go to the other side, of course the level can be done either way using only 1 side of the screen because of the lack of any other obstacles.
--Stage 2: 
+    -Stage 1: Here we are introduced to the concept of stairs and vertical movement, all previous stages were 100% horizontal movement, in this stage there are 2 unbreakable platforms dividing the horizontal movement of the level so the stairs is our only way to go to the other side, of course the level can be done either way using only 1 side of the screen because of the lack of any other obstacles.
+    -Stage 2: 
 
  
