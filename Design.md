@@ -26,13 +26,9 @@ The goal of the game is to go through all the levels by surviving and destroying
 
 On all levels you can find a variety things in common:
 
-+ Balls of 3 different colors, they are the main enemy of the game and the color itself doesn't affect the gameplay, its just a visual thing. The balls come in 4 different sizes and upon shooting at a big one it splits into two smaller ones. If the player does this two more times the ball will split into two balls of the smallest size which, upon shooting again will die.
+Balls of 3 different colors, they are the main enemy of the game and the color itself doesn't affect the gameplay, its just a visual thing. The balls come in 4 different sizes and upon shooting at a big one it splits into two smaller ones. If the player does this two more times the ball will split into two balls of the smallest size which, upon shooting again will die.
 
 ![Balls](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Balloons.png?raw=true)
-
-+ Blocks have a different layout each level. Some blocks disappear after being shot, others do not, and there is a third type that are hidden and can reveal bonuses.
-
-+ Enemies appear after a while (depending on the level it takes less time) start appearing
 
 If we understand an object as a thing we can touch and see, the only objects that exist in the game are,
 Power-ups, Enemies, balls, blocks
@@ -53,7 +49,7 @@ Most levels feature common enemies, the balls, different items and upgrades and 
 
 Items drop randomly from enemies or Crystal Platforms.
 
-This games difficulty is heavily affected by RNG or Random  number generator as a level can be rushed if you get a Vulcan Missile and a Force Field from the start and just spam the trigger, other factor that might affect the way you handle difficulty is if you are going for a highscore or not, if you do, factors like using the dynamite or going fot the cakes can handicap your progress, your score will most certainly increase by a lot.
+This games difficulty is heavily affected by RNG or Random  number generator as a level can be rushed if you get a Vulcan Missile and a Force Field from the start and just spam the trigger, other factor that might affect the way you handle difficulty is if you are going for a highscore or not, if you do, factors like using the dynamite or going for the cakes can handicap your progress, your score will most certainly increase by a lot.
 
 1. Level 1, Mount Fuji:
    - Stage 1: The tutorial level, this level has the peculiarity of not having any animals spawn, logical thing as this level only seems to want you to focus on what these balls are and how they behave, the Item drops are minimal but the full pool of items is available from the start.
@@ -62,12 +58,16 @@ This games difficulty is heavily affected by RNG or Random  number generator as 
 
 Overall Mount Fuji is an easy level, a many tutorials are, with few interventions from the animals with the gameplay.
 
-2. Level 2, Mount Keirin:
+##2. Level 2, Mount Keirin:
    - Stage 1: Here we are introduced to the concept of stairs and vertical movement, all previous stages were 100% horizontal movement, in this stage there are 2 unbreakable platforms dividing the horizontal movement of the level so the stairs is our only way to go to the other side, of course the level can be done either way using only 1 side of the screen because of the lack of any other obstacles.
    - Stage 2: This stage spawns a medium ball and a big one and the catch is that we are presented to 3 sets of vertical Crystal platforms that make the behavior of the balls harder to predict, but this can be offset easily by destroying them and this levels becomes almost as easy as the tutorial level but with some extra balls going around
    - Stage 3: Here things get a bit more tricky, 2 Full size balls spawn from the top on opposite directions, so even though there aren't any movement restricting elements, 2 full sized balls can be really difficult if not careful with dynamites.
 
 Mount Keirin starts to pick up some difficulty as elements are introduced and the amount of balls on the screen slowly build up, at this point dynamite are really detrimental to progress, more precisely in the 3rd stage where if you pick up dynamite, both balls will instantly split into tons of small and hard to see/evade ones.
+
+
+
+
 
 
  
