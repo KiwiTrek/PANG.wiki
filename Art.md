@@ -110,6 +110,18 @@ Sadly, not everything was available online, so we had to extract many other elem
 
 ![24](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Splash%20art%20gifs/25.gif?raw=true)
 
+*Right after starting the game, as long as the player doesn't "insert a coin", the game will continuously loop these two videos:
+
+[AFKLoop1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/AFKLoopOne.MP4)
+
+[AFKLoop2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/AFKLoopOne.MP4)
+
+*The plane transitions that occur after you complete an area:
+
+https://github.com/WillyTrek19/PANG/blob/master/Wiki/Art/Transitions/All%20transitions.wmv
+
+All the individual transitions can be found [here](https://github.com/WillyTrek19/PANG/tree/master/Wiki/Art/Transitions).
+
 > [Go back to the top](https://github.com/WillyTrek19/PANG/wiki/Art#page-content)
 
 > [Return Home](https://github.com/WillyTrek19/PANG/wiki)
