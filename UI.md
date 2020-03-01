@@ -11,8 +11,9 @@
 The game follows a simple arcade-like workflow, different from the one of a console in the sense that there're no inside menus to choose from. Each screen comes one after the other depending of the actions the player chooses to do.
 ## UI Navigation Map
 From a schematic point of view, the game's workflow looks like this:
-![WorkflowScheme]()
+![WorkflowScheme](https://github.com/WillyTrek19/PANG/blob/master/Wiki/UI/Workflow.png)
 
+[(View PDF document)](https://github.com/WillyTrek19/PANG/blob/master/Wiki/UI/Workflow.pdf)
 For a more throughout explanation, proceed reading.
 ## Demo Sequence
 Upon starting the game, it displays a check-up for the RAM and a copyright and trademark warning.
