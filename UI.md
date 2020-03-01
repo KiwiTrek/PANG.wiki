@@ -15,6 +15,7 @@ From a schematic point of view, the game's workflow looks like this:
 ![WorkflowScheme](https://github.com/WillyTrek19/PANG/blob/master/Wiki/UI/Workflow.png)
 
 [(View PDF document)](https://github.com/WillyTrek19/PANG/blob/master/Wiki/UI/Workflow.pdf)
+
 For a more throughout explanation, proceed reading.
 ## Demo Sequence
 Upon starting the game, it displays a check-up for the RAM and a copyright and trademark warning.
