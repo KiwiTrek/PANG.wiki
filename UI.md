@@ -53,7 +53,7 @@ When a level is completed, the player will be brought back to the world map, in 
 
 This cycle of level and stage completion repeats until the end of the game if no lives are lost.
 ## Game Over
-If the player is hit by one of the balloons or they run out of time, they lose a life.
+If the player is hit by one of the balloons or they run out of time, they lose a life and the level resets.
 ![TimeOver](https://github.com/WillyTrek19/PANG/blob/master/Wiki/UI/TimeOver.png)
 
 If they lose all their lives, they enter into a timer in which they can either insert a new credit and press continue or wait 10 seconds until the next part.
