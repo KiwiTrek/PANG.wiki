@@ -1,4 +1,4 @@
-# Narrative structure: 
+# Narrative structure
 
 The game has little to no background story, Pang consist in two brothers traveling around the world fighting deathly balloons that suddenly appear from the sky.
 As you can see, the games strong point isn't its lore, which probably was made up on the spot; but at that time it was enough, due to its arcade nature, which by itself didn't usually focus on storytelling.
