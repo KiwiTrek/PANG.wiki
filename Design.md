@@ -26,11 +26,11 @@ The goal of the game is to go through all the levels by surviving and destroying
 
 On all levels you can find a variety things in common:
 
-### Balls
+### Balloons
 
 Balloons of 3 different colors, they are the main enemy of the game and the color itself doesn't affect the gameplay, its just a visual thing. The balloons come in 4 different sizes and upon shooting at a big one it splits into two smaller ones. If the player does this two more times the balloons will split into two balloons of the smallest size which, upon shooting again will die.
 
-![Balloons](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Balloons.png?raw=true)
+![Balloons](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Breaking_Balls.png?raw=true)
 
 ### Blocks & Stairs
 
