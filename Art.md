@@ -18,13 +18,10 @@ Overall, it's a simple game when it comes to art; but it works functionally and 
 ![Concept1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/BoxOfficeCaratula.jpg)
 ![Concept2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/GameFlyer.png)
 ![Concept3](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/buster_bros_bezel.png)
-# Spritesheets
 ![Concept4](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/AlternativeBoxArt.jpg)
-We have collected all of the game's sprites and edited them with transparent background to make their usage easier.
 ![Concept5](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/BacksideBoxArt.jpg)
-
-(Big thanks to the members of "The Spriter's Resource" community, that took the time to extract a good amount of them and made them available to the public, which can be found [here](https://www.spriters-resource.com/arcade/pangbusterbrospompingworld/))
-
+# Spritesheets
+We have collected all of the game's sprites and edited them with transparent background to make their usage easier.
 In alphabetic order: 
 ### Animals:
 
