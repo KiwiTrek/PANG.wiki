@@ -142,8 +142,8 @@ Taj Mahal seems like a slow down to level difficulty, with the only remarkable s
 
 ## Level 7, Leningrad:
    - Stage 1: on this stage we are introduced to a single new mechanic: frozen floor, there isn't any platform, the frozen floor makes it so you go slightly faster but when you try to stop you conserve a little bit of momentum and travel a little more in the direction you were going, if it wasn't for the animals spawning around half of the timer left, this level would be as easy as tutorial but with 1 more big balloon (2 big balloons spawn in this one).
-  - Stage 2: this stage is divided in 2 by a platform that goes all the way from left to right, the only way to access the lower part is by using the stairs which are located on 4 places around the platform, the player spawns on top of the platform right in teh middle and 4 medium big balls spawn on each corner of the map, teh difficulty here lacks on knowing where to focus 1st, lower side or top side, and also, no matter what side you choose, you have reduced space to maneuver, sin the lower side has frozen floor and has a little bit less space than the upper side, the upper side seems to be the better option on what to focus 1st.
-  - Stage 3: on this stage teh player spawn on top of a structure of 3 small floors with small holes with 1 set of stair on the left and right side of the stage, the purpose of these stairs is to get back on top of the main structure because once the balloons get small enough they can get into the floors and the small holes and get from one side to the other with ease, making it difficult for the player to kill them while standing on the actual floor of the level.
+  - Stage 2: this stage is divided in 2 by a platform that goes all the way from left to right, the only way to access the lower part is by using the stairs which are located on 4 places around the platform, the player spawns on top of the platform right in the middle and 4 medium big balls spawn on each corner of the map, the difficulty here lacks on knowing where to focus 1st, lower side or top side, and also, no matter what side you choose, you have reduced space to maneuver, sin the lower side has frozen floor and has a little bit less space than the upper side, the upper side seems to be the better option on what to focus 1st.
+  - Stage 3: on this stage the player spawn on top of a structure of 3 small floors with small holes with 1 set of stair on the left and right side of the stage, the purpose of these stairs is to get back on top of the main structure because once the balloons get small enough they can get into the floors and the small holes and get from one side to the other with ease, making it difficult for the player to kill them while standing on the actual floor of the level.
 1 big balloon and 1 medium big one spawn almost on top of the player on this level.
 
 Leningrad doesn't put up as hard of a challenge as i think the developers wanted it to be, maybe the ice floor mechanic was supposed to be harder to manage, that would explain why they use an entire stage just to set up the mechanic and let you get used to it, otherwise, there isn't anything more to say about difficulty.
@@ -165,6 +165,4 @@ Overall Paris seems to have a kind of reverse difficulty, where the 1st stage is
 
 London is a small step up in difficulty again, making interesting use of the platforms, the most memorable stage here being stage 3 with its pit of death if you get trapped down there when the balloons are small enough.
 
-## Level 10, Barcelona: 
 
- 
