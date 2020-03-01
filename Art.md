@@ -14,6 +14,7 @@ Overall, it's a simple game when it comes to art; but it works functionally and 
 
 ## Concept art and other sources
 * [Instruction Manual](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/pang-manual-1989.pdf)
+
 ![Concept1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/BoxOfficeCaratula.jpg)
 ![Concept2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/GameFlyer.png)
 ![Concept3](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/buster_bros_bezel.png)
