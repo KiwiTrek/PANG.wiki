@@ -26,22 +26,58 @@ The goal of the game is to go through all the levels by surviving and destroying
 
 On all levels you can find a variety things in common:
 
-+ Balloons of 3 different colors, they are the main enemy of the game and the color itself doesn't affect the gameplay, its just a visual thing. The balloons come in 4 different sizes and upon shooting at a big one it splits into two smaller ones. If the player does this two more times the balloons will split into two balloons of the smallest size which, upon shooting again will die.
+### Balloons
 
-![Balloons](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Balloons.png?raw=true)
+Balloons of 3 different colors, they are the main enemy of the game and the color itself doesn't affect the gameplay, its just a visual thing. The balloons come in 4 different sizes and upon shooting at a big one it splits into two smaller ones. If the player does this two more times the balloons will split into two balloons of the smallest size which, upon shooting again will die.
 
-+ Blocks have a different layout each level. Some blocks disappear after being shot, others do not, and there is a third type that are hidden and can reveal bonuses.
+![Balloons](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Breaking_Balls.png?raw=true)
 
-+ Enemies appear after a while (depending on the level it takes less time) start appearing
+### Blocks & Stairs
 
-If we understand an object as a thing we can touch and see, the only objects that exist in the game are,
-Power-ups, Enemies, balloons, blocks
+Blocks have a different layout each level. Some blocks disappear after being shot, others do not, and there is a third type that are hidden and can reveal bonuses. All of these blocks are always on the same spot of the level and are not random.
 
-What objects need to be defined, what events need to be raised,
-and what actions are fired for each event? It may be useful to break the objects down into
-subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects
-(walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller
-objects etc.
+Depending on the level there are also some stairs wich can help the player reach higher crystal platforms. A useful thing to know is that if the player is going up the stairs and is "inside" a block, he/she can shoot through the block.
+
+![Blocks](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Crystal_Blocks.png?raw=true)
+
+### Animals
+
+Animals appear after a while (depending on the level it takes less time) to mostly annoy the player. The majority of them are only there to block the player's shots and if they hit the player, the player won't be able to shoot for 4 seconds.
+
++ Humming-bird: One of the animals that can hit balloons and not the player. Goes in a straight line and has two health.
++ Crab: The other animal that can hit the balloons and not the player. Tries to get to the player and has two health.
++ Owl: One of the animals that can hit the player. Goes in a straight line and has two health.
++ Bird: Another animal that can hit the player. Goes in a circle around the center of the level and has two health.
++ Hermit crab: The last of the animals that can hit the player. Spawns on the ground and climbs to the ceiling to fall on top of the player. Has one health.
+
+![Animals](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Animals.png?raw=true)
+
+### Power-ups
+
+Power-ups can drop from a balloon when it is killed. Each power-up does a different thing:
+
++ Double Wire: a twin harpoon that allows two shots at once.
++ Power Wire: a grappling hook that stays attached to the ceiling or block for a short period of time. This time can be decreased by rapidly pressing the shoot button.
++ Vulcan Missile: a high-caliber gun that works much like a machine gun allowing rapid shots.
++ Force field: Item that allows the player to take a hit and not die from it, killing the ball but losing the force field.
++ Hourglass: Item that slows the balls down.
++ Clock: Item which stops the balls for a short time.
++ Dynamite: Item that pops all of the balloons down to their smallest size simultaneously.
++ Extra life: Item that appears after destroying all the blocks of certain stages (first one is). Sometimes appears after popping some balloons. You can also get lifes reaching certain scores (20.000, 100.00 points…)
+
+Something to note is that there is no ammunition limit to any weapon.
+
+### Food
+
+At a certain point in the stage, a food item will drop down that is worth several hundred (or thousand in the later stages) bonus points. These are different and of increasing value, until a 48,000-point cake slice is reached; thereafter the bonuses are all cake slices, alternating between 48,000 and 50,000 points.
+
+![Food](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Food.png?raw=true)
+
+### Scoring
+
+At the end of a playthrough or if the player runs out of lives, he/she can insert more coins or end the "run" by introducing his/her name and assigning it to the score the player got throughout the whole run. The player gains score by aquiring power-ups, food and popping balls. As more balls are popped in quick succession more points are earned.
+
+Something to note is that the dynamite gives the maximum "combo points" for every ball popped.
 
 
 # Level Analysis:  difficulty, items / power-ups / enemies. Collision layout.
