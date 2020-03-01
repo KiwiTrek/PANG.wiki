@@ -38,6 +38,8 @@ Blocks have a different layout each level. Some blocks disappear after being sho
 
 Depending on the level there are also some stairs wich can help the player reach higher crystal platforms. A useful thing to know is that if the player is going up the stairs and is "inside" a block, he/she can shoot through the block.
 
+![Blocks](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Crystal_Blocks.png?raw=true)
+
 ### Animals
 
 Animals appear after a while (depending on the level it takes less time) to mostly annoy the player. The majority of them are only there to block the player's shots and if they hit the player, the player won't be able to shoot for 4 seconds.
