@@ -221,4 +221,6 @@ Athens big difficulty is on the 3rd stage since there is a lot of skill needed t
 the 1st stage does require some skill for the loss of power-ups if they get to the floor. The 2nd one is
 obviously the easiest of the three since the major difficulty are the animals.
 
+> [Go back to the top](https://github.com/WillyTrek19/PANG/wiki/Design#page-content)
 
+> [Return Home](https://github.com/WillyTrek19/PANG/wiki)
