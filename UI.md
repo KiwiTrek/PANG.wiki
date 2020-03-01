@@ -54,19 +54,19 @@ When a level is completed, the player will be brought back to the world map, in 
 This cycle of level and stage completion repeats until the end of the game if no lives are lost.
 ## Game Over
 If the player is hit by one of the balloons or they run out of time, they lose a life.
-![TimeOver]()
+![TimeOver](https://github.com/WillyTrek19/PANG/blob/master/Wiki/UI/TimeOver.png)
 
 If they lose all their lives, they enter into a timer in which they can either insert a new credit and press continue or wait 10 seconds until the next part.
 ![Continue?](https://github.com/WillyTrek19/PANG/blob/master/Wiki/UI/Continue.png)
 
 When the timer runs out, another timer starts for the player to enter 3 letters which will then be included in the leaderboard if the player's score is high enough.
 ![NameEnter](https://github.com/WillyTrek19/PANG/blob/master/Wiki/UI/Name%20Entry.png)
-![GameOver]()
+![GameOver](https://github.com/WillyTrek19/PANG/blob/master/Wiki/UI/GameOver.png)
 
 If no credits are introduced, they'll be brought back to the demo sequence.
 ## Ending
 After completing the last stage, an ending cutscene will start playing, in which we see the main protagonists going off around the Easter Island, and the credits will start rolling.
-![Ending]()
+![Ending](https://github.com/WillyTrek19/PANG/blob/master/Wiki/UI/Ending.png)
 
 Afterwards the name enter sequence will begin again, and the player will be brought again to the demo sequence.
 > [Go back to the top](https://github.com/WillyTrek19/PANG/wiki/UI#page-content)
