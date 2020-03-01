@@ -160,6 +160,6 @@ Overall Paris seems to have a kind of reverse difficulty, where the 1st stage is
 
 ##Level 9, London: 
   - Stage 1: The layout of this stage is a set of 4 vertical platforms that form a kind of wall, the outer 2 are made of solid platform and the inner 2 are made of crystal platforms, a single big balloon spawns in the middle of both of the inner ones, the player character also spawns in the middle of the inner ones, the level is pretty hard when the smaller balloons start bouncing around, alternatively you can try and break the big balloon from the beginning as it spawn right on top of the player, but you would have to dodge in the right moment to not die by the small balloons.
- - Stage 2:
+ - Stage 2: on this stage, you find 2 floors made with platforms, to the right a set of stairs that take you to the next floor and to the left, open space, on the upper floor a big balloons spawns and on the middle one, 3 medium smaller balloons, 
 
  
