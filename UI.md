@@ -65,7 +65,8 @@ When the timer runs out, another timer starts for the player to enter 3 letters 
 
 If no credits are introduced, they'll be brought back to the demo sequence.
 ## Ending
-After completing the last stage, an ending cutscene will start playing, in which we see the main protagonists going off around the Easter Island, and the credits will start rolling.
+After completing the last stage, an ending cutscene will start playing, in which we see the main protagonists driving off around the Easter Island, and the credits will start rolling.
+
 ![Ending](https://github.com/WillyTrek19/PANG/blob/master/Wiki/UI/Ending.png)
 
 Afterwards the name enter sequence will begin again, and the player will be brought again to the demo sequence.
