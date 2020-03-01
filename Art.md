@@ -19,7 +19,8 @@ Overall, it's a simple game when it comes to art; but it works functionally and 
 ![Concept2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/GameFlyer.png)
 ![Concept3](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/buster_bros_bezel.png)
 ![Concept4](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/AlternativeBoxArt.jpg)
-![Concept5](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/BacksideBoxArt.jpg)
+![Concept5](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/BusterBrosGB.jpg)
+![Concept6](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/BacksideBoxArt.jpg)
 # Spritesheets
 We have collected all of the game's sprites and edited them with transparent background to make their usage easier.
 In alphabetic order: 
