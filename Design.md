@@ -44,11 +44,11 @@ Depending on the level there are also some stairs wich can help the player reach
 
 Animals appear after a while (depending on the level it takes less time) to mostly annoy the player. The majority of them are only there to block the player's shots and if they hit the player, the player won't be able to shoot for 4 seconds.
 
-+ Humming-bird: One of the animals that can hit balloons and not the player. Goes in a straight line and has two health.
-+ Crab: The other animal that can hit the balloons and not the player. Tries to get to the player and has two health.
++ Crab: One of the animals that can hit the balloons and not the player. Tries to get to the player and has two health.
++ Humming-bird: The other animal that can hit balloons and not the player. Goes in a straight line and has two health.
 + Owl: One of the animals that can hit the player. Goes in a straight line and has two health.
-+ Bird: Another animal that can hit the player. Goes in a circle around the center of the level and has two health.
-+ Hermit crab: The last of the animals that can hit the player. Spawns on the ground and climbs to the ceiling to fall on top of the player. Has one health.
++ Hermit crab: Another animal that can hit the player. Spawns on the ground and climbs to the ceiling to fall on top of the player. Has one health.
++ Bird: The last animal that can hit the player. Goes in a circle around the center of the level and has two health.
 
 ![Animals](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Animals.png?raw=true)
 
@@ -66,6 +66,8 @@ Power-ups can drop from a balloon when it is killed. Each power-up does a differ
 + Extra life: Item that appears after destroying all the blocks of certain stages (first one is). Sometimes appears after popping some balloons. You can also get lifes reaching certain scores (20.000, 100.00 points…)
 
 Something to note is that there is no ammunition limit to any weapon.
+
+![Power-ups](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Power-ups.png?raw=true)
 
 ### Food
 
