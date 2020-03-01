@@ -4,13 +4,13 @@
 * [Analysis of each level](https://github.com/WillyTrek19/PANG/wiki/Art#level-analysis)
 * [Other Assets](https://github.com/WillyTrek19/PANG/wiki/Art#other-assets)
 # Mood Analysis & Concept Art
-This game's art direction is mostly joyful and playful in terms of music and tone. It has both a more safari looking aesthetic, probably to appeal to the "World Tour" idea; and more structured square layout for platforms and the more puzzle-like elements, making it an unconventional, yet somehow enjoyable combination.
+This game's art direction is mostly joyful and playful in terms of music and tone. It has both a safari looking aesthetic, probably to represent the "World Tour" idea better; and a structured square layout for platforms and the puzzle-like elements, making it an unconventional, yet somehow enjoyable combination.
 
-The jungle, aztec and mayan aesthetic is pretty common in these kinds of bubble-based puzzle games. Other games like _Zuma_ by PopCap Games and many other inspired products usually go for the same aesthetic. In this game, however, it's kept minimal (only shown in the animals and the outfits).
+The jungle, aztec and mayan aesthetic is pretty common in these kinds of bubble-based puzzle games. Other games like _Zuma_ by PopCap Games and many other inspired products usually go for the same aesthetic. In this game, however, it's kept minimal (only shown in the animals and the outfits); but we can sense the trend starting from these kinds of games.
 
 One thing that's not consistent between different parts of both outside and inside the game are the character's designs and art styles, changing between splasharts, ingame icons and concept art, most likely to appeal different publics, as western kids usually prefer more serious and realistic looking games and less similar to japanese anime. One interesting detail to notice is that the japanese art style is reminiscent to that of Akira Toriyama, creator of the Dragon Ball series; though we haven't found any confirmation if he actually made them.
 
-Overall, it's a simple game when it comes to art; but it works functionally and thus makes for a perfectly enjoyable experience.
+Overall, it's a simple game when it comes to art; but it works functionally and thus makes for a perfectly enjoyable experience, which was what, at the time, many arcades were aiming towards.
 
 ## Concept art and other sources
 * [Instruction Manual](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/pang-manual-1989.pdf)
