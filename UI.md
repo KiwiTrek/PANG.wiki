@@ -8,6 +8,7 @@
   * [Ending](https://github.com/WillyTrek19/PANG/wiki/UI#ending)
 
 # Game Workflow
+The game follows a simple arcade-like workflow, different from the one of a console in the sense that there're no inside menus to choose from. Each screen comes one after the other depending of the actions the player chooses to do.
 ## UI Navigation Map
 From a schematic point of view, the game's workflow looks like this:
 ![WorkflowScheme]()
@@ -19,6 +20,8 @@ Upon starting the game, it displays a check-up for the RAM and a copyright and t
 ![RAMOk]()![Copyright]()
 
 The game, when no credits are introduced, enters a demo sequence that scrolls between different screens, which are:
+* The Title Screen:
+![TitleScreen1]()![TitleScreen2]()![TitleScreen3]()
 * A tutorial screen, which itself can explain:
   * The main mechanics of the game
 ![MainMech]()
@@ -56,9 +59,16 @@ If the player is hit by one of the balloons or they run out of time, they lose a
 If they lose all their lives, they enter into a timer in which they can either insert a new credit and press continue or wait 10 seconds until the next part.
 ![Continue?]()
 
-When the timer runs out, another timer starts for the player to enter 3 
+When the timer runs out, another timer starts for the player to enter 3 letters which will then be included in the leaderboard if the player's score is high enough.
+![NameEnter]()
+![GameOver]()
 
+If no credits are introduced, they'll be brought back to the demo sequence.
 ## Ending
+After completing the last stage, an ending cutscene will start playing, in which we see the main protagonists going off around the Easter Island, and the credits will start rolling.
+![Ending]()
+
+Afterwards the name enter sequence will begin again, and the player will be brought again to the demo sequence.
 > [Go back to the top](https://github.com/WillyTrek19/PANG/wiki/UI#page-content)
 
 > [Return Home](https://github.com/WillyTrek19/PANG/wiki)
