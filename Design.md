@@ -26,19 +26,19 @@ The goal of the game is to go through all the levels by surviving and destroying
 
 On all levels you can find a variety things in common:
 
-## Balls
+### Balls
 
 Balloons of 3 different colors, they are the main enemy of the game and the color itself doesn't affect the gameplay, its just a visual thing. The balloons come in 4 different sizes and upon shooting at a big one it splits into two smaller ones. If the player does this two more times the balloons will split into two balloons of the smallest size which, upon shooting again will die.
 
 ![Balloons](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Balloons.png?raw=true)
 
-## Blocks & Stairs
+### Blocks & Stairs
 
 Blocks have a different layout each level. Some blocks disappear after being shot, others do not, and there is a third type that are hidden and can reveal bonuses. All of these blocks are always on the same spot of the level and are not random.
 
 Depending on the level there are also some stairs wich can help the player reach higher crystal platforms. A useful thing to know is that if the player is going up the stairs and is "inside" a block, he/she can shoot through the block.
 
-## Animals
+### Animals
 
 Animals appear after a while (depending on the level it takes less time) to mostly annoy the player. The majority of them are only there to block the player's shots and if they hit the player, the player won't be able to shoot for 4 seconds.
 
@@ -50,7 +50,7 @@ Animals appear after a while (depending on the level it takes less time) to most
 
 ![Animals](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Animals.png?raw=true)
 
-## Power-ups
+### Power-ups
 
 Power-ups can drop from a balloon when it is killed. Each power-up does a different thing:
 
@@ -65,13 +65,13 @@ Power-ups can drop from a balloon when it is killed. Each power-up does a differ
 
 Something to note is that there is no ammunition limit to any weapon.
 
-## Food
+### Food
 
 At a certain point in the stage, a food item will drop down that is worth several hundred (or thousand in the later stages) bonus points. These are different and of increasing value, until a 48,000-point cake slice is reached; thereafter the bonuses are all cake slices, alternating between 48,000 and 50,000 points.
 
 ![Food](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Sprites/Sprites,%20updated/Arcade%20-%20Pang%20Buster%20Bros%20Pomping%20World%20-%20Food.png?raw=true)
 
-## Scoring
+### Scoring
 
 At the end of a playthrough or if the player runs out of lives, he/she can insert more coins or end the "run" by introducing his/her name and assigning it to the score the player got throughout the whole run. The player gains score by aquiring power-ups, food and popping balls. As more balls are popped in quick succession more points are earned.
 
