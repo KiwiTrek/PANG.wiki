@@ -8,7 +8,7 @@ This game's art direction is mostly joyful and playful in terms of music and ton
 
 The jungle, aztec and mayan aesthetic is pretty common in these kinds of bubble-based puzzle games. Other games like _Zuma_ by PopCap Games and many other inspired products usually go for the same aesthetic. In this game, however, it's kept minimal (only shown in the animals and the outfits).
 
-One thing that's not consistent between different parts of both outside and inside the game are the character's designs and art styles, changing between splasharts, ingame icons and concept art, most likely to appeal different publics, as western kids usually prefer more serious and realistic looking games and less similar to japanese anime. One interesting detail to notice is that the japanese art style is reminiscent to that of Akira Toriyama, creator of the Dragon Ball series.
+One thing that's not consistent between different parts of both outside and inside the game are the character's designs and art styles, changing between splasharts, ingame icons and concept art, most likely to appeal different publics, as western kids usually prefer more serious and realistic looking games and less similar to japanese anime. One interesting detail to notice is that the japanese art style is reminiscent to that of Akira Toriyama, creator of the Dragon Ball series; though we haven't found any confirmation if he actually made them.
 
 Overall, it's a simple game when it comes to art; but it works functionally and thus makes for a perfectly enjoyable experience.
 
