@@ -1,0 +1,1 @@
+We do not own any of the information or images used for this wiki. Buster Bros and all of the content used in this wiki is property of Mitchell Co., Hudson Soft & Capcom. Every piece of content is used and can be used by anyone for non-commercial projects.
