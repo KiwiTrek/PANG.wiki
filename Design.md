@@ -1,3 +1,25 @@
+# Page Content
+* [Narrative Structure](https://github.com/WillyTrek19/PANG/wiki/Design#narrative-structure)
+* [Controls](https://github.com/WillyTrek19/PANG/wiki/Design#controls)
+* [Gameplay](https://github.com/WillyTrek19/PANG/wiki/Design#gameplay)
+  * [Balloons](https://github.com/WillyTrek19/PANG/wiki/Design#balloons)
+  * [Block & Stairs](https://github.com/WillyTrek19/PANG/wiki/Design#blocks--stairs)
+  * [Animals](https://github.com/WillyTrek19/PANG/wiki/Design#animals)
+  * [Power Ups](https://github.com/WillyTrek19/PANG/wiki/Design/_edit#power-ups)
+  * [Food](https://github.com/WillyTrek19/PANG/wiki/Design/_edit#food)
+  * [Scoring](https://github.com/WillyTrek19/PANG/wiki/Design#scoring)
+* [Level Analysis](https://github.com/WillyTrek19/PANG/wiki/Design#level-analysis--difficulty-items--power-ups--enemies-collision-layout)
+  * [Level 1: Mt. Fuji](https://github.com/WillyTrek19/PANG/wiki/Design#level-1-mount-fuji)
+  * [Level 2: Mt. Keirin](https://github.com/WillyTrek19/PANG/wiki/Design#level-2-mount-keirin)
+  * [Level 3: Emerald Temple](https://github.com/WillyTrek19/PANG/wiki/Design#level-3emerald-temple)
+  * [Level 4: Ankor Watt](https://github.com/WillyTrek19/PANG/wiki/Design#level-4-ankor-watt)
+  * [Level 5: Australia](https://github.com/WillyTrek19/PANG/wiki/Design#level-5-australia)
+  * [Level 6: Taj Majal](https://github.com/WillyTrek19/PANG/wiki/Design#level-6-taj-mahal)
+  * [Level 7: Leningrad](https://github.com/WillyTrek19/PANG/wiki/Design#level-7-leningrad)
+  * [Level 8: Paris](https://github.com/WillyTrek19/PANG/wiki/Design#level-8-paris)
+  * [Level 9: London](https://github.com/WillyTrek19/PANG/wiki/Design#level-9-london)
+  * [Level 11: Athens](https://github.com/WillyTrek19/PANG/wiki/Design#level-11-athens)
+
 # Narrative structure
 
 The game has little to no background story, Pang consist in two brothers traveling around the world fighting deathly balloons that suddenly appear from the sky.
@@ -93,21 +115,21 @@ Items drop randomly from enemies or Crystal Platforms.
 
 This games difficulty is heavily affected by RNG or Random  number generator as a level can be rushed if you get a Vulcan Missile and a Force Field from the start and just spam the trigger for example, other factor that might affect the way you handle difficulty is if you are going for a highscore or not, if you do, factors like using the dynamite or going for the cakes can handicap your progress but your score will most certainly increase by a lot.
 
-## 1. Level 1, Mount Fuji:
+## Level 1, Mount Fuji:
    - Stage 1: The tutorial level, this level has the peculiarity of not having any animals spawn, logical thing as this level only seems to want you to focus on what these balloons are and how they behave, the Item drops are minimal but the full pool of items is available from the start.
    - Stage 2: Here the player is introduced to the existence of platforms in the game, fun fact the 1st platforms the player is introduced is to the breakable or "crystal" platforms.
    - Stage 3: In this Stage the player sees 2 new things, there are unbreakable platforms and there can be more than 1 balloon at the beginning, in stage 1 and 2 the only enemy was a single splitting balloon of the biggest size, here we are shown 1 of those and a smaller one of smaller size, the2nd to smallest size.
 
 Overall Mount Fuji is an easy level, a many tutorials are, with few interventions from the animals with the gameplay.
 
-## 2. Level 2, Mount Keirin:
+## Level 2, Mount Keirin:
    - Stage 1: Here we are introduced to the concept of stairs and vertical movement, all previous stages were 100% horizontal movement, in this stage there are 2 unbreakable platforms dividing the horizontal movement of the level so the stairs is our only way to go to the other side, of course the level can be done either way using only 1 side of the screen because of the lack of any other obstacles.
    - Stage 2: This stage spawns a medium balloon and a big one and the catch is that we are presented to 3 sets of vertical Crystal platforms that make the behavior of the balloons harder to predict, but this can be offset easily by destroying them and this levels becomes almost as easy as the tutorial level but with some extra balloons going around
    - Stage 3: Here things get a bit more tricky, 2 Full size balloons spawn from the top on opposite directions, so even though there aren't any movement restricting elements, 2 full sized balloons can be really difficult if not careful with dynamites.
 
 Mount Keirin starts to pick up some difficulty as elements are introduced and the amount of balloons on the screen slowly build up, at this point dynamite are really detrimental to progress, more precisely in the 3rd stage where if you pick up dynamite, both balloons will instantly split into tons of small and hard to see/evade ones.
 
-## 3. Level 3,Emerald Temple: 
+## Level 3,Emerald Temple: 
    - Stage 1: Here 1 Big balloon and a middle sized one are "trap" between small platforms in the middle of the screen, some of them at the center of this structure, on this level the animal spawn rate starts to increase. Before we could see one here and there but here you notice their intervention more.
    - Stage 2: Here we find a hollow cross pattern of 2 platforms on each side of this "cross", on the left and right side of the platforms pointing north, 2 of the second to biggest balloons spawn, this stage is actually easy if you manage the amount of balloons on the screen by going 1st one side and then the other, animals take their time to start coming but size in this level only 2 of those spawn, if done correctly almost none will spawn or if they do they wont be relevant.
    - Stage 3: Here the balloons spawn in 3 parts, to the far right are 2 small balloons bouncing in the same patterns against a vertical platform, to the right of that platform is a set of stairs to that reach its top, then at the center of the level a big balloon spawns on top of the player, to the right of the player spawn there is a set of 2 stairs, one small set of stairs that are a little bit away from the a fore mentioned platform and just elevates the player a little bit, then right besides the the same platform, half connected to the previous stairs, there are another stairs that go the rest of the way up the vertical platform. Then on the left side: there are 2 small medium balloons and 1 small balloon bouncing in a box like space on the upper side, the lower side of the box being a Crystal platform, then, below, a standing platform and a set of stairs that goes all the way to the bottom.
@@ -115,7 +137,7 @@ Careful thinking should be used when choosing where to go 1st, the middle big ba
 
 Emerald Temple starts to shake things up, not by adding new elements but showing that navigating the stage can sometimes be more difficult than killing the balloons.
 
-## 4. Level 4, Ankor Watt: 
+## Level 4, Ankor Watt: 
   - Stage 1: This stage has 3 of the same structure spread in around, 2 small vertical platforms with a small set of stairs on each side that lead to the top of the platforms, 2 big balloons spawn in the middle going  in opposite directions, what makes this stage tricky is constantly going up and down these small obstacles to kill the balloons.
   - Stage 2: In this stage, around the middle of the screen, there is an arrangement of 14 small square platforms, 7 almost right in the middle and another 7 slightly lower and interspersed with the previous 7 and both lines of 7 having some breakable/crystal squares among them, 1 big balloon and 1 medium big balloon spawn on top of the 14 squares, the difficulty here  is to acknowledge what crystal block to shoot to free the balloons in a way that doesn't get messy, sure you can shoot them between the gaps in the squares but the items, power ups and fruits would stay on the platforms making the stage take more time and hampering your core if you are going for that. Is also Worth noting that this stage spawns a lot of birds after some time to make the balloons bounce on difficult directions
   - Stage 3: Here we see a set of 13 small Crystal platforms spread around the screen, 2 of them being really close to the ground to almost the height of the player character, 2 balloons spawn, 1 big one, 1 medium small one, this level is tricky because its hard to predict where will the balloons bounce with so many platforms, and one could argue that breaking all platforms is a good strategy, but the level makes sure we don't think about that because after some time, crabs start falling from the top of the level, falling on the platforms on top and probably breaking the balloons while we are doing something else, making the already hard to predict behavior even harder, one should start breaking them from the gaps as soon as possible before it start raining crabs, some bird will come some time later if teh player takes too much time adding even more unpredictability.
@@ -130,7 +152,7 @@ Ankor Watt is more than difficult, tricky, if you don't understand what this lev
 
 Australia tries to trick us with the game mechanics, here we have to think outside the box, the most difficult thing is that unless you played before is hard to know what to do on a level in the 1st try, and even if you get what the game is trying to do, you still need to think about a way of solving the problem.
 
-## Level 6: Taj Mahal: 
+## Level 6, Taj Mahal: 
   - Stage 1: On this stage, the player character Spawns on top of a line of small squares, to the left of him, 1 medium big Balloon bouncing towards the left, bellow the player spawn, 2 big balloons bouncing to the right, this stage just takes you by surprise, because we usually spawn in a rather "safe" zone, here, if you stand still 10 seconds you die, if you run without looking to the right, you die, it is better to think before jumping, but once you are in the ground the danger is not over because the platform you were on acts as another ceiling making it so the balloons bounce more frequently, the stage can get easily out of hand if we are not careful. 
 
   - Stage 2: On this stage the player spawns in the middle low area, then to the right there are a set of stairs to go up to a large platform on the middle of the screen where a medium big balloon spawns, then to the upper left of the large platform we can see a big balloon trap between a solid platform down and a vertical crystal platform under which lies another crystal platform, to to upper right most area there is another solid platform. This level is a kind of mini puzzle, after you deal with the medium big balloon that comes down, you have to be careful with the one trapped because if you break the crystal platform with bad timing, you might not have time to go back to where the stairs are and drop down to wait for the balloon, to make life easier, just break the other vertical crystal platform 1st as it frees another drop down that makes it easier for yo to deal with the balloons safely and to make maters worse, many animals will spawn around the time you get up.
