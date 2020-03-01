@@ -4,8 +4,23 @@
 * [Analysis of each level](https://github.com/WillyTrek19/PANG/wiki/Art#level-analysis)
 * [Other Assets](https://github.com/WillyTrek19/PANG/wiki/Art#other-assets)
 # Mood Analysis & Concept Art
+This game's art direction is mostly joyful and playful in terms of music and tone. It has both a more safari looking aesthetic, probably to appeal to the "World Tour" idea; and more structured square layout for platforms and the more puzzle-like elements, making it an unconventional, yet somehow enjoyable combination.
+
+The jungle, aztec and mayan aesthetic is pretty common in these kinds of bubble-based puzzle games. Other games like _Zuma_ by PopCap Games and many other inspired products usually go for the same aesthetic. In this game, however, it's kept minimal (only shown in the animals and the outfits).
+
+One thing that's not consistent between different parts of both outside and inside the game are the character's designs and art styles, changing between splasharts, ingame icons and concept art, most likely to appeal different publics, as western kids usually prefer more serious and realistic looking games and less similar to japanese anime. One interesting detail to notice is that the japanese art style is reminiscent to that of Akira Toriyama, creator of the Dragon Ball series.
+
+Overall, it's a simple game when it comes to art; but it works functionally and thus makes for a perfectly enjoyable experience.
+
+## Concept art and other sources
+* [Instruction Manual](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/pang-manual-1989.pdf)
+![Concept1](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/BoxOfficeCaratula.jpg)
+![Concept2](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/GameFlyer.png)
+![Concept3](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/buster_bros_bezel.png)
 # Spritesheets
+![Concept4](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/AlternativeBoxArt.jpg)
 We have collected all of the game's sprites and edited them with transparent background to make their usage easier.
+![Concept5](https://github.com/WillyTrek19/PANG/blob/master/Wiki/Concept%20Art/BacksideBoxArt.jpg)
 
 (Big thanks to the members of "The Spriter's Resource" community, that took the time to extract a good amount of them and made them available to the public, which can be found [here](https://www.spriters-resource.com/arcade/pangbusterbrospompingworld/))
 
