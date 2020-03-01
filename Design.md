@@ -165,7 +165,7 @@ Overall Paris seems to have a kind of reverse difficulty, where the 1st stage is
 
 London is a small step up in difficulty again, making interesting use of the platforms, the most memorable stage here being stage 3 with its pit of death if you get trapped down there when the balloons are small enough.
 
-### Level 11, Athens:
+## Level 11, Athens:
 - Stage 1: The layout seems quite simple, there is one platform made out of little blocks evenly spaced
 out, some staris to get to the platform, and a second platform jus above the floor with again, evenly
 spaced out blocks just wide enough that the player doesn't get stuck in the holes but the small balls do.
